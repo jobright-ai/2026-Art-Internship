@@ -120,5 +120,4 @@ For a complete list, click the following sortable link below:
 | **[eXp Realty](http://exprealty.com)** | **[Social Media & Videography Intern](https://jobright.ai/jobs/info/6b0477b0a72582cade08dc88?utm_campaign=1053&utm_source=git)** | Las Cruces, NM, United States | On Site | Nov 23 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Sports Intern- Fall 2026](https://jobright.ai/jobs/info/6ae74b56bad9293a40a4203e?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Nov 23 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6b0532f33210e87f92af8101?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Nov 23 |
-| **[Interlochen Center for the Arts](http://www.interlochen.org/)** | **[Artist Relations and Administrative Intern (Summer)](https://jobright.ai/jobs/info/6b052edbf3d341d69b607604?utm_campaign=1053&utm_source=git)** | Interlochen, MI, United States | On Site | Nov 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
