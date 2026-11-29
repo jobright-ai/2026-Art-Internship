@@ -59,7 +59,6 @@ For a complete list, click the following sortable link below:
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Nexora Solutions](https://www.linkedin.com/company/74301328)** | **[Video Game Production Coordinator Intern](https://jobright.ai/jobs/info/6b0c3c6f35efce80a22a405d?utm_campaign=1053&utm_source=git)** | El Segundo, CA, United States | Hybrid | Nov 29 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b0620c1dbad4c4bd2504892?utm_campaign=1053&utm_source=git)** | Raleigh, NC, United States | Hybrid | Nov 29 |
-| **[Bliss Babe](https://www.findyourblissbabe.com/)** | **[College Credit Internship – Media & Content Assistant](https://jobright.ai/jobs/info/6b0b7785a30f88bec139d5de?utm_campaign=1053&utm_source=git)** | Los Angeles metropolitan area, United States | On Site | Nov 28 |
 | **[AccuWeather](http://www.accuweather.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6ae4e53077c09cb3bd4afec4?utm_campaign=1053&utm_source=git)** | State College, PA, United States | On Site | Nov 28 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 28 |
 | ↳ | **[Paid Intern (Photojournalist/Multi-Media Journalist/Producer)](https://jobright.ai/jobs/info/69f179ef8feca91f149202ba?utm_campaign=1053&utm_source=git)** | Wichita, KS | On Site | Nov 28 |
