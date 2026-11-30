@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Burson](https://www.bursonglobal.com)** | **[Burson Summer 2027 HBSI (Client-Facing, USA Hybrid)](https://jobright.ai/jobs/info/6afb29075305ed998d91a519?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
+| **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Nov 30 |
 | **[Pinehurst Resort](https://www.pinehurst.com/)** | **[Tournament Operations Intern-Tournament Operations-Seasonal](https://jobright.ai/jobs/info/6b0db7e9c5b0bc482623de5d?utm_campaign=1053&utm_source=git)** | Pinehurst, NC, United States | On Site | Nov 30 |
 | **[Worcester Railers HC](https://www.railershc.com)** | **[Community & Fan Engagement Intern Spring 2027](https://jobright.ai/jobs/info/6b0db933621caf01dbd9dd9c?utm_campaign=1053&utm_source=git)** | Worcester, MA, United States | On Site | Nov 30 |
 | **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS Museum Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88cd4ecd54c2a7ec86fc?utm_campaign=1053&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
