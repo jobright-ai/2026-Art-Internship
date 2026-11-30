@@ -57,8 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Talent Team Intern](https://jobright.ai/jobs/info/6b0d1011a9b4e3977418d767?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
-| ↳ | **[Post Production Intern](https://jobright.ai/jobs/info/6b0d349b73801517ffcc3f2f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 29 |
+| **[Canyon Entertainment Group](https://canyonentertainmentgroup.com)** | **[Video Editing, Post-Production Intern](https://jobright.ai/jobs/info/6b0d4b1e2899ca3847387051?utm_campaign=1053&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Remote | Nov 30 |
+| ↳ | **[Video Editing, Post Production Internship](https://jobright.ai/jobs/info/6b0d4b092899ca384738704f?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Remote | Nov 30 |
+| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Post Production Intern](https://jobright.ai/jobs/info/6b0d349b73801517ffcc3f2f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 30 |
+| ↳ | **[Talent Team Intern](https://jobright.ai/jobs/info/6b0d1011a9b4e3977418d767?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 30 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b0620c1dbad4c4bd2504892?utm_campaign=1053&utm_source=git)** | Raleigh, NC, United States | Hybrid | Nov 29 |
 | **[AccuWeather](http://www.accuweather.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6ae4e53077c09cb3bd4afec4?utm_campaign=1053&utm_source=git)** | State College, PA, United States | On Site | Nov 28 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 28 |
@@ -115,7 +117,4 @@ For a complete list, click the following sortable link below:
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[NBC Local Boston News Internships – Summer 2027](https://jobright.ai/jobs/info/6b04a04913646880439e3932?utm_campaign=1053&utm_source=git)** | Needham, MA, United States | On Site | Nov 23 |
 | ↳ | **[NBC Local Production, Editorial, and Marketing News Internships – Summer 2027](https://jobright.ai/jobs/info/6af21afe8cbcfef4a59d89d3?utm_campaign=1053&utm_source=git)** | Universal City, CA, United States | On Site | Nov 23 |
 | **[American Enterprise Institute](http://www.aei.org)** | **[Summer Intern: American History and Culture](https://jobright.ai/jobs/info/6b049cb6b4933fb9f435f6f8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Nov 23 |
-| **[FloSports](http://www.flosports.tv/)** | **[Spring Internship - Video Production Editor / Shooter](https://jobright.ai/jobs/info/6b046f324c822a415e670bd0?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Nov 23 |
-| **[NBCUniversal](https://www.nbcuniversal.com)** | **[Music Internships – Summer 2027](https://jobright.ai/jobs/info/6af1fc67905985ccaa407554?utm_campaign=1053&utm_source=git)** | Universal City, CA, United States | On Site | Nov 23 |
-| **[eXp Realty](http://exprealty.com)** | **[Social Media & Videography Intern](https://jobright.ai/jobs/info/6b0477b0a72582cade08dc88?utm_campaign=1053&utm_source=git)** | Las Cruces, NM, United States | On Site | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
