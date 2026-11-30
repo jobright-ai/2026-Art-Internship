@@ -58,6 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Talent Team Intern](https://jobright.ai/jobs/info/6b0d1011a9b4e3977418d767?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 29 |
+| ↳ | **[Post Production Intern](https://jobright.ai/jobs/info/6b0d349b73801517ffcc3f2f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 29 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b0620c1dbad4c4bd2504892?utm_campaign=1053&utm_source=git)** | Raleigh, NC, United States | Hybrid | Nov 29 |
 | **[AccuWeather](http://www.accuweather.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6ae4e53077c09cb3bd4afec4?utm_campaign=1053&utm_source=git)** | State College, PA, United States | On Site | Nov 28 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 28 |
