@@ -57,14 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS Museum Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88cd4ecd54c2a7ec86fc?utm_campaign=1053&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 30 |
+| ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Nov 30 |
 | **[Canyon Entertainment Group](https://canyonentertainmentgroup.com)** | **[Video Editing, Post-Production Intern](https://jobright.ai/jobs/info/6b0d4b1e2899ca3847387051?utm_campaign=1053&utm_source=git)** | Greater Toronto Area, Ontario, Canada | Remote | Nov 30 |
 | ↳ | **[Video Editing, Post Production Internship](https://jobright.ai/jobs/info/6b0d4b092899ca384738704f?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Remote | Nov 30 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Post Production Intern](https://jobright.ai/jobs/info/6b0d349b73801517ffcc3f2f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 30 |
 | ↳ | **[Talent Team Intern](https://jobright.ai/jobs/info/6b0d1011a9b4e3977418d767?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 30 |
 | **[Kimley-Horn](https://www.kimley-horn.com/)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b0620c1dbad4c4bd2504892?utm_campaign=1053&utm_source=git)** | Raleigh, NC, United States | Hybrid | Nov 29 |
 | **[AccuWeather](http://www.accuweather.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6ae4e53077c09cb3bd4afec4?utm_campaign=1053&utm_source=git)** | State College, PA, United States | On Site | Nov 28 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 28 |
-| ↳ | **[Paid Intern (Photojournalist/Multi-Media Journalist/Producer)](https://jobright.ai/jobs/info/69f179ef8feca91f149202ba?utm_campaign=1053&utm_source=git)** | Wichita, KS | On Site | Nov 28 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Paid Intern (Photojournalist/Multi-Media Journalist/Producer)](https://jobright.ai/jobs/info/69f179ef8feca91f149202ba?utm_campaign=1053&utm_source=git)** | Wichita, KS | On Site | Nov 28 |
 | **[Inspire](https://inspirebrands.com)** | **[Production Intern, Maverick Studios Content Kitchen - Summer 2027](https://jobright.ai/jobs/info/6b00d9430ae14188d58c1e82?utm_campaign=1053&utm_source=git)** | Atlanta, Georgia, United States | On Site | Nov 28 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Editorial (Summer 2027)](https://jobright.ai/jobs/info/6aee418ae0c9de7b05f8d0f2?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | Remote | Nov 28 |
 | **[IRONCLAD](https://thisisironclad.com)** | **[INTERNSHIP: Post Production](https://jobright.ai/jobs/info/6a8774fee8b6601d12903bba?utm_campaign=1053&utm_source=git)** | Virginia Beach, VA, United States | On Site | Nov 27 |
@@ -79,10 +81,8 @@ For a complete list, click the following sortable link below:
 | **[Girl Scouts of Citrus Council](https://www.citrus-gs.org/)** | **[Position: Intern for the Girl Scout Experience Team](https://jobright.ai/jobs/info/6aaaaea78e1bf0f764af5a6c?utm_campaign=1053&utm_source=git)** | Orlando, FL, United States | On Site | Nov 26 |
 | **[Toyon Research Corporation](http://toyon.com)** | **[Video Labeling Intern](https://jobright.ai/jobs/info/6a9902cadd171c7285793716?utm_campaign=1053&utm_source=git)** | Goleta, CA, United States | On Site | Nov 26 |
 | **[WMUR-TV](http://www.wmur.com/)** | **[Creative Services Intern](https://jobright.ai/jobs/info/6aebb3c082f0ac077443c597?utm_campaign=1053&utm_source=git)** | Manchester, NH, United States | On Site | Nov 26 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Nov 26 |
 | **[Ripken Baseball](https://www.ripkenbaseball.com)** | **[Spring Tournament Operations Intern](https://jobright.ai/jobs/info/6b0822020bd5d5fe945f386d?utm_campaign=1053&utm_source=git)** | Pigeon Forge, TN, United States | On Site | Nov 26 |
 | **[Unrivaled Sports](https://www.unrivaledsports.com)** | **[Events and Experiences Internship](https://jobright.ai/jobs/info/6af590bc79862a378dcec808?utm_campaign=1053&utm_source=git)** | Oneonta, NY, United States | On Site | Nov 26 |
-| **[Federal Reserve Bank of San Francisco](http://www.frbsf.org)** | **[Federal Reserve Summer 2027 Economics Writing and Analysis Internship](https://jobright.ai/jobs/info/6ab28e061e4847ddae914c13?utm_campaign=1053&utm_source=git)** | Richmond, VA, United States | On Site | Nov 26 |
 | **[Hearst](http://www.hearst.com)** | **[Audience Intern - Summer 2027](https://jobright.ai/jobs/info/6b07ed4058da992a6cc0ac8d?utm_campaign=1053&utm_source=git)** | Houston, TX, United States | Hybrid | Nov 26 |
 | ↳ | **[Creative Services Intern](https://jobright.ai/jobs/info/6b07ed2d58da992a6cc0ac81?utm_campaign=1053&utm_source=git)** | Manchester, NH, United States | On Site | Nov 26 |
 | ↳ | **[Houston Chronicle Visuals Internship - Summer 2027](https://jobright.ai/jobs/info/6b07ed2b879b90d610783512?utm_campaign=1053&utm_source=git)** | Houston, TX, United States | Hybrid | Nov 26 |
@@ -109,8 +109,4 @@ For a complete list, click the following sortable link below:
 | **[True Manufacturing](https://www.truemfg.com)** | **[Video Intern](https://jobright.ai/jobs/info/6b056a4e63d280053ef829b3?utm_campaign=1053&utm_source=git)** | O'Fallon, MO, United States | Hybrid | Nov 24 |
 | **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Opera Artistic Administration (Spring 2027) (32134)](https://jobright.ai/jobs/info/6abb0b061acb8fc6f09c2a88?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | On Site | Nov 23 |
 | **[American Enterprise Institute](http://www.aei.org)** | **[Summer Intern: Editing Services](https://jobright.ai/jobs/info/6b04d6217fd2e33bde097c5e?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Nov 23 |
-| **[Lifeway Christian Resources](https://wordsearchbible.lifeway.com/)** | **[Summer Internship /Editor - Magazine & Devotionals](https://jobright.ai/jobs/info/6b04ab3f7fd2e33bde096489?utm_campaign=1053&utm_source=git)** | Contiguous United States | Remote | Nov 23 |
-| ↳ | **[Summer Internship / Production Editor - Kids Ministry](https://jobright.ai/jobs/info/6b04ab6e7fd2e33bde096498?utm_campaign=1053&utm_source=git)** | Contiguous United States | Remote | Nov 23 |
-| **[CLD PR & Experiential Productions](https://cldstylehouse.com)** | **[Event Production Intern](https://jobright.ai/jobs/info/6b04b8b47bec27df08f93b5a?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Nov 23 |
-| **[USAFacts](https://www.usafacts.org)** | **[Data Storytelling Intern](https://jobright.ai/jobs/info/6af221b48cbcfef4a59d96ae?utm_campaign=1053&utm_source=git)** | Bellevue, WA, United States | Hybrid | Nov 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
