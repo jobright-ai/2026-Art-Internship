@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0e23c4ec821a4c6c714f88?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
+| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0e31d97e6652edfa949880?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[West Shore Home](http://westshorehome.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b0df357f91499900ee5b133?utm_campaign=1053&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
 | **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0defa14ecd54c2a7ecc5ca?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[Burson](https://www.bursonglobal.com)** | **[Burson Summer 2027 HBSI (Client-Facing, USA Hybrid)](https://jobright.ai/jobs/info/6afb29075305ed998d91a519?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Nov 30 |
@@ -110,6 +110,4 @@ For a complete list, click the following sortable link below:
 | **[Emergent](https://emergent.sh)** | **[Doom Scroller Intern](https://jobright.ai/jobs/info/6b05bd8d2835ccc63ff54492?utm_campaign=1053&utm_source=git)** | United States | Remote | Nov 24 |
 | **[Dow Jones](http://www.dowjones.com)** | **[Summer 2027 Bartley Fellowship - Opinion Internship-1](https://jobright.ai/jobs/info/6acd545de7a1d93332111394?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 24 |
 | **[MATTE Projects](https://matteprojects.com/)** | **[Edit Intern - Winter/Spring 2027](https://jobright.ai/jobs/info/6ae8c12afb2cd420ace686c5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 24 |
-| **[Thomson Reuters](http://thomsonreuters.com)** | **[Reuters News Internship Program 2027 (Temp Guild) - Graphics, New York](https://jobright.ai/jobs/info/6ae8b176777c336eb6d65133?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Nov 24 |
-| **[True Manufacturing](https://www.truemfg.com)** | **[Video Intern](https://jobright.ai/jobs/info/6b056a4e63d280053ef829b3?utm_campaign=1053&utm_source=git)** | O'Fallon, MO, United States | Hybrid | Nov 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
