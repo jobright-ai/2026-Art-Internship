@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok USDS Joint Venture](https://usdsjv.tiktok.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0e8642ee8438c63c014741?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
+| **[Union Home Mortgage Corp.](https://www.uhm.com/)** | **[Video Content Intern](https://jobright.ai/jobs/info/6aff7d7572b9be368529294d?utm_campaign=1053&utm_source=git)** | Strongsville, OH, United States | On Site | Dec 01 |
 | **[United States Golf Association (USGA)](http://www.usga.org)** | **[2027 Digital Media Intern](https://jobright.ai/jobs/info/6b0e6781bfbd3c7230fb20a7?utm_campaign=1053&utm_source=git)** | Liberty Corner, NJ, United States | Remote | Nov 30 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
@@ -68,8 +68,8 @@ For a complete list, click the following sortable link below:
 | **[Pinehurst Resort](https://www.pinehurst.com/)** | **[Tournament Operations Intern-Tournament Operations-Seasonal](https://jobright.ai/jobs/info/6b0db7e9c5b0bc482623de5d?utm_campaign=1053&utm_source=git)** | Pinehurst, NC, United States | On Site | Nov 30 |
 | **[Worcester Railers HC](https://www.railershc.com)** | **[Community & Fan Engagement Intern Spring 2027](https://jobright.ai/jobs/info/6b0db933621caf01dbd9dd9c?utm_campaign=1053&utm_source=git)** | Worcester, MA, United States | On Site | Nov 30 |
 | **[JAARS, Inc.](https://www.jaars.org/)** | **[JAARS Museum Intern - Summer 2027](https://jobright.ai/jobs/info/6b0d88cd4ecd54c2a7ec86fc?utm_campaign=1053&utm_source=git)** | Waxhaw, North Carolina, United States | On Site | Nov 30 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 30 |
-| ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Nov 30 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Nov 30 |
+| ↳ | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Nov 30 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Post Production Intern](https://jobright.ai/jobs/info/6b0d349b73801517ffcc3f2f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 30 |
 | ↳ | **[Talent Team Intern](https://jobright.ai/jobs/info/6b0d1011a9b4e3977418d767?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 30 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern Job Details / Schindler Group](https://jobright.ai/jobs/info/6b0e505a00902d857e8afb1d?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Nov 29 |
@@ -107,5 +107,4 @@ For a complete list, click the following sortable link below:
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Performance and Artist-in-Residence Summer Intern](https://jobright.ai/jobs/info/6b062a8adbad4c4bd2504d47?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Nov 24 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b06150f0e7eacd1ea645e54?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Nov 24 |
 | **[Diamond Baseball Holdings](http://diamondbaseballholdings.com/)** | **[Intern, Video Production (58567)](https://jobright.ai/jobs/info/6b0614eb45a65b5da366e28a?utm_campaign=1053&utm_source=git)** | Rome, GA, United States | On Site | Nov 24 |
-| **[Tepa Companies](https://www.tepa.com/)** | **[Multimedia Communications Intern - Summer 2027](https://jobright.ai/jobs/info/6ae925df061d6d7ff3d80cb2?utm_campaign=1053&utm_source=git)** | Kansas City, MO, United States | On Site | Nov 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
