@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0ff5df2359c0f0a54e7a11?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 02 |
+| **[Sinclair Inc.](http://sbgi.net)** | **[News Intern (Low Country Live)](https://jobright.ai/jobs/info/6af32c127c81de7a524bcc88?utm_campaign=1053&utm_source=git)** | Mount Pleasant, SC, United States | On Site | Dec 02 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f58df31395938f8c40758?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
 | **[Paul Smith](https://www.paulsmith.co.uk)** | **[Press & VIP, Intern - Los Angeles](https://jobright.ai/jobs/info/6b0f6355adb1c9c7ace6cc6f?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[KQED](http://www.kqed.org)** | **[Visual Journalism Intern](https://jobright.ai/jobs/info/6b0f4e44f9455b0083ac0f7c?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
@@ -99,7 +101,6 @@ For a complete list, click the following sortable link below:
 | **[Inspire](https://inspirebrands.com)** | **[Production Intern, Maverick Studios Content Kitchen - Summer 2027](https://jobright.ai/jobs/info/6b00d9430ae14188d58c1e82?utm_campaign=1053&utm_source=git)** | Atlanta, Georgia, United States | On Site | Nov 28 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Editorial (Summer 2027)](https://jobright.ai/jobs/info/6aee418ae0c9de7b05f8d0f2?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | Remote | Nov 28 |
 | **[IRONCLAD](https://thisisironclad.com)** | **[INTERNSHIP: Post Production](https://jobright.ai/jobs/info/6a8774fee8b6601d12903bba?utm_campaign=1053&utm_source=git)** | Virginia Beach, VA, United States | On Site | Nov 27 |
-| **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b0a073daaf0c31c7c970db6?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 27 |
 | **[Houston Chronicle](http://www.houstonchronicle.com/)** | **[Audience Intern - Summer 2027](https://jobright.ai/jobs/info/6aeca652465e3d23713802c0?utm_campaign=1053&utm_source=git)** | Houston, TX, United States | Hybrid | Nov 27 |
 | ↳ | **[Houston Chronicle Visuals Internship - Summer 2027](https://jobright.ai/jobs/info/6b09adc15f0c27a3a3cec583?utm_campaign=1053&utm_source=git)** | Houston, TX, United States | Hybrid | Nov 27 |
 | **[Higginbotham](https://www.higginbotham.com)** | **[Higginbotham 2027 Summer Internship - Corporate Marketing & Communications Video Editor Intern](https://jobright.ai/jobs/info/6a96d895f5337b2cf731e252?utm_campaign=1053&utm_source=git)** | Fort Worth, TX, United States | On Site | Nov 27 |
@@ -120,5 +121,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Production Intern](https://jobright.ai/jobs/info/6b07449e20135524ca72b55e?utm_campaign=1053&utm_source=git)** | Knoxville, TN, United States | On Site | Nov 25 |
 | **[VOX ATL](https://voxatl.org)** | **[Poetry @ VOX Near Peer Intern](https://jobright.ai/jobs/info/6b074a5808b131a5c6579679?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 25 |
 | ↳ | **[Atlanta Teen Voices Journalism Fellowship Near-Peer Intern](https://jobright.ai/jobs/info/6af4a22a2278454e18c36fc8?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Nov 25 |
-| **[Pinehurst Resort](https://www.pinehurst.com/)** | **[Golf Course Maintenance Intern-No 11-Seasonal](https://jobright.ai/jobs/info/6b06fc192c2b1d2eebe110df?utm_campaign=1053&utm_source=git)** | Pinehurst, NC, United States | On Site | Nov 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
