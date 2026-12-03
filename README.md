@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Sightline Media Group](http://sightlinemediagroup.com/)** | **[Editorial Intern, Military Times](https://jobright.ai/jobs/info/6acc5672a56e5406e57bd70d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | Remote | Dec 03 |
+| **[Payday Music Publishing](https://www.paydaypub.com)** | **[Publishing Intern](https://jobright.ai/jobs/info/6b11a5e43e3468f6f3db944c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
+| **[The Voice of College Football Network](https://www.linkedin.com/company/105024297)** | **[College Football Media & Content Operations Intern](https://jobright.ai/jobs/info/6b11a2503a8d78505c9bcdc0?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 03 |
+| **[David Zwirner](http://www.davidzwirner.com/)** | **[Museum & Institutional Partnerships Intern](https://jobright.ai/jobs/info/6af7901341166cab7564ce32?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Lifestyle Show Spring Semester Intern](https://jobright.ai/jobs/info/6ad8d2e939284cd5242809db?utm_campaign=1053&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 03 |
 | ↳ | **[Intern/News](https://jobright.ai/jobs/info/6a52fd288ef95364ead909bd?utm_campaign=1053&utm_source=git)** | Panama City, FL, United States | On Site | Dec 03 |
 | **[Social View Agency](https://socialviewagency.com)** | **[On-Site Social Media Videographer Internship](https://jobright.ai/jobs/info/6b1166ce3a8d78505c9bab3b?utm_campaign=1053&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 03 |
@@ -80,9 +84,9 @@ For a complete list, click the following sortable link below:
 | **[Paul Smith](https://www.paulsmith.co.uk)** | **[Press & VIP, Intern - Los Angeles](https://jobright.ai/jobs/info/6b0f6355adb1c9c7ace6cc6f?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 01 |
 | **[Lewis & Clark College](https://www.lclark.edu)** | **[Narrative Medicine Internship: Chronic Pain Project Spring '27](https://jobright.ai/jobs/info/6b106b57311724ec505f95c0?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 01 |
-| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
+| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | ↳ | **[Activision 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b10abbda82eed946e874f6f?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
-| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
+| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
 | **[Utah Jazz](http://www.nba.com/jazz)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af217ba905985ccaa4086cd?utm_campaign=1053&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 01 |
 | **[KQED](http://www.kqed.org)** | **[Visual Journalism Intern](https://jobright.ai/jobs/info/6b0f4e44f9455b0083ac0f7c?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
 | **[People Inc.](https://www.people.inc/)** | **[Editorial Intern, People](https://jobright.ai/jobs/info/6b0f2ea13537ca63765f4e5c?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
@@ -100,7 +104,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af3742480020ca3a8975c8e?utm_campaign=1053&utm_source=git)** | Fort Myers, FL, United States | On Site | Dec 01 |
 | ↳ | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af3741d7c81de7a524bfb75?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 01 |
 | **[United States Golf Association (USGA)](http://www.usga.org)** | **[2027 Digital Media Intern](https://jobright.ai/jobs/info/6b0e6781bfbd3c7230fb20a7?utm_campaign=1053&utm_source=git)** | Liberty Corner, NJ, United States | Remote | Dec 01 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
 | **[Woocheen](https://woocheen.com)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5a1b31395938f8c407a1?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5b993537ca63765f6d45?utm_campaign=1053&utm_source=git)** | Juneau, AK, United States | Remote | Dec 01 |
 | **[Fox News Media](https://www.foxnews.com/)** | **[Summer 2027 FOX News Media Internship Program - FOX Noticias](https://jobright.ai/jobs/info/6aba1a19eeb00e733cc0276c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
