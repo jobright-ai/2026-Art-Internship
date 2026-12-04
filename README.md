@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[New York Post](http://nypost.com/)** | **[Decider Features Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b12f4617a4d7d5d6e91adb3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b12d1355be91c60e8da2650?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[Apple](https://www.apple.com)** | **[Apple Music Intern](https://jobright.ai/jobs/info/6b1252d459467c9f3c09a815?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | On Site | Dec 03 |
 | **[Inspire](https://inspirebrands.com)** | **[Production Intern, Maverick Studios Content Kitchen - Summer 2027](https://jobright.ai/jobs/info/6b00d9430ae14188d58c1e82?utm_campaign=1053&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 03 |
@@ -95,9 +96,9 @@ For a complete list, click the following sortable link below:
 | **[Paul Smith](https://www.paulsmith.co.uk)** | **[Press & VIP, Intern - Los Angeles](https://jobright.ai/jobs/info/6b0f6355adb1c9c7ace6cc6f?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 01 |
 | **[Lewis & Clark College](https://www.lclark.edu)** | **[Narrative Medicine Internship: Chronic Pain Project Spring '27](https://jobright.ai/jobs/info/6b106b57311724ec505f95c0?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 01 |
-| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
-| ↳ | **[Activision 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b10abbda82eed946e874f6f?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
+| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b10abbda82eed946e874f6f?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
+| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
 | **[Utah Jazz](http://www.nba.com/jazz)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af217ba905985ccaa4086cd?utm_campaign=1053&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 01 |
 | **[KQED](http://www.kqed.org)** | **[Visual Journalism Intern](https://jobright.ai/jobs/info/6b0f4e44f9455b0083ac0f7c?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
 | **[People Inc.](https://www.people.inc/)** | **[Editorial Intern, People](https://jobright.ai/jobs/info/6b0f2ea13537ca63765f4e5c?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
