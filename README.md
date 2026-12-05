@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ForTheYouth](https://www.fortheyouth.us)** | **[Music Content Creator Intern](https://jobright.ai/jobs/info/6b14847ab9ba3f5e952ffa4e?utm_campaign=1053&utm_source=git)** | Chicago, IL, United States | On Site | Dec 05 |
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY-TV 10 Unpaid CTV Streaming Content Production Intern, Spring 2027](https://jobright.ai/jobs/info/6ad194ea9c2b265c6799ab4e?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 05 |
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 05 |
@@ -98,8 +99,8 @@ For a complete list, click the following sortable link below:
 | **[Peabody Essex Museum](http://www.pem.org/)** | **[Art & Nature Center Intern](https://jobright.ai/jobs/info/6b112ffa21c4a2a667e95e10?utm_campaign=1053&utm_source=git)** | Salem, MA, United States | On Site | Dec 03 |
 | **[WETA](https://weta.org/)** | **[Digital Media: Local History Intern (Full-Time)](https://jobright.ai/jobs/info/6b112f0e277b2b5c22f4b18b?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 03 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Multimedia Summer Intern](https://jobright.ai/jobs/info/6b1085ff0e58d1ef57a43aeb?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 02 |
-| **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Intern](https://jobright.ai/jobs/info/6b122e3a16fb26a9adf2fde2?utm_campaign=1053&utm_source=git)** | Highland Park, Illinois, United States | On Site | Dec 02 |
-| ↳ | **[Multimedia Production Intern](https://jobright.ai/jobs/info/6b122e2dceef8eadd2d73793?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 02 |
+| **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Production Intern](https://jobright.ai/jobs/info/6b122e2dceef8eadd2d73793?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 02 |
+| ↳ | **[Multimedia Intern](https://jobright.ai/jobs/info/6b122e3a16fb26a9adf2fde2?utm_campaign=1053&utm_source=git)** | Highland Park, Illinois, United States | On Site | Dec 02 |
 | **[Reading Royals](https://royalshockey.com)** | **[Video Production + Game Presentation Internship (Winter 2027)](https://jobright.ai/jobs/info/6b10a6c2277b2b5c22f489ab?utm_campaign=1053&utm_source=git)** | Reading, PA, United States | On Site | Dec 02 |
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 02 |
 | **[Vinci Games](https://www.blacktophoopsvr.com)** | **[Content Creator Intern – Ruffnauts: New Frontiers (Social VR Game, TikTok)](https://jobright.ai/jobs/info/6b109e0147161f4e18f5dcf8?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 02 |
@@ -114,8 +115,8 @@ For a complete list, click the following sortable link below:
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 01 |
 | **[Lewis & Clark College](https://www.lclark.edu)** | **[Narrative Medicine Internship: Chronic Pain Project Spring '27](https://jobright.ai/jobs/info/6b106b57311724ec505f95c0?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 01 |
 | **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
-| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | ↳ | **[Activision 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b10abbda82eed946e874f6f?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
+| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | **[Utah Jazz](http://www.nba.com/jazz)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af217ba905985ccaa4086cd?utm_campaign=1053&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 01 |
 | **[KQED](http://www.kqed.org)** | **[Visual Journalism Intern](https://jobright.ai/jobs/info/6b0f4e44f9455b0083ac0f7c?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
 | **[People Inc.](https://www.people.inc/)** | **[Editorial Intern, People](https://jobright.ai/jobs/info/6b0f2ea13537ca63765f4e5c?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
