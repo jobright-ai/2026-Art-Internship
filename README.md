@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[SaverSystems](https://saversystems.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b16c66e0e5f00f17d067700?utm_campaign=1053&utm_source=git)** | Richmond, IN, United States | On Site | Dec 07 |
 | **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Intern](https://jobright.ai/jobs/info/6b11f740085aa0770a9316de?utm_campaign=1053&utm_source=git)** | Saint Paul, MN, United States | On Site | Dec 06 |
 | ↳ | **[Multimedia Intern](https://jobright.ai/jobs/info/6b122e3a16fb26a9adf2fde2?utm_campaign=1053&utm_source=git)** | Highland Park, Illinois, United States | On Site | Dec 06 |
 | **[Elite Podcast Studio](ElitePodcastStudio.com)** | **[Social Media & Content Creation Internship (Tampa, FL)](https://jobright.ai/jobs/info/6b15f1929f42096f7bd8c164?utm_campaign=1053&utm_source=git)** | Odessa, FL, United States | On Site | Dec 06 |
@@ -134,10 +135,9 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 01 |
 | ↳ | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af3741d7c81de7a524bfb75?utm_campaign=1053&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 01 |
 | **[United States Golf Association (USGA)](http://www.usga.org)** | **[2027 Digital Media Intern](https://jobright.ai/jobs/info/6b0e6781bfbd3c7230fb20a7?utm_campaign=1053&utm_source=git)** | Liberty Corner, NJ, United States | Remote | Dec 01 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
 | **[Woocheen](https://woocheen.com)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5a1b31395938f8c407a1?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5b993537ca63765f6d45?utm_campaign=1053&utm_source=git)** | Juneau, AK, United States | Remote | Dec 01 |
 | **[Fox News Media](https://www.foxnews.com/)** | **[Summer 2027 FOX News Media Internship Program - FOX Noticias](https://jobright.ai/jobs/info/6aba1a19eeb00e733cc0276c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
 | **[West Shore Home](http://westshorehome.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b0df357f91499900ee5b133?utm_campaign=1053&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Nov 30 |
-| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Booking Intern](https://jobright.ai/jobs/info/6b0dbca62899ca3847389a64?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Nov 30 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
