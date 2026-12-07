@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 07 |
+| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Museum of Natural Science Internship](https://jobright.ai/jobs/info/6b16f3b7cdbb1ec8fa4a9c2a?utm_campaign=1053&utm_source=git)** | North Carolina, United States | On Site | Dec 07 |
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[NBC Connecticut Digital Producer Intern - Summer 2027](https://jobright.ai/jobs/info/6b16ec670e5f00f17d068dba?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[A/V Production Technology Intern](https://jobright.ai/jobs/info/6b16d4b81b008128d0cd2c06?utm_campaign=1053&utm_source=git)** | McDowell County, North Carolina, United States | Hybrid | Dec 07 |
@@ -65,6 +67,7 @@ For a complete list, click the following sortable link below:
 | **[LEO Events](http://leoevents.com)** | **[Summer Intern](https://jobright.ai/jobs/info/6b16ee60e00bdd25559399ec?utm_campaign=1053&utm_source=git)** | Memphis, TN, United States | On Site | Dec 07 |
 | **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Intern](https://jobright.ai/jobs/info/6b11f740085aa0770a9316de?utm_campaign=1053&utm_source=git)** | Saint Paul, MN, United States | On Site | Dec 06 |
 | ↳ | **[Multimedia Intern](https://jobright.ai/jobs/info/6b122e3a16fb26a9adf2fde2?utm_campaign=1053&utm_source=git)** | Highland Park, Illinois, United States | On Site | Dec 06 |
+| **[N.C. Department of Information Technology](https://it.nc.gov)** | **[First Lady's 2027 Summer Intern](https://jobright.ai/jobs/info/6b170e62bacfefb9f725bcea?utm_campaign=1053&utm_source=git)** | North Carolina, United States | Hybrid | Dec 06 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY Unpaid Digital Intern, Spring 2027](https://jobright.ai/jobs/info/6abee9b9d9621c5b283924da?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 06 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Video and Interactive Training Production Intern - Ditch Witch](https://jobright.ai/jobs/info/6aa3aa4c959a10d7230d3185?utm_campaign=1053&utm_source=git)** | Perry, OK, United States | On Site | Dec 06 |
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
@@ -134,9 +137,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 01 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
 | **[Inspire](https://inspirebrands.com)** | **[Production Intern, Maverick Studios Content Kitchen - Spring 2027](https://jobright.ai/jobs/info/6af21db51aaffa49f7381608?utm_campaign=1053&utm_source=git)** | Atlanta, Georgia, United States | On Site | Dec 01 |
-| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 01 |
 | **[United States Golf Association (USGA)](http://www.usga.org)** | **[2027 Digital Media Intern](https://jobright.ai/jobs/info/6b0e6781bfbd3c7230fb20a7?utm_campaign=1053&utm_source=git)** | Liberty Corner, NJ, United States | Remote | Dec 01 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 01 |
 | **[Woocheen](https://woocheen.com)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5a1b31395938f8c407a1?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f5b993537ca63765f6d45?utm_campaign=1053&utm_source=git)** | Juneau, AK, United States | Remote | Dec 01 |
 | **[Fox News Media](https://www.foxnews.com/)** | **[Summer 2027 FOX News Media Internship Program - FOX Noticias](https://jobright.ai/jobs/info/6aba1a19eeb00e733cc0276c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Nov 30 |
