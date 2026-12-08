@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 08 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
 | **[Woodward Communications, Inc.](https://www.wcinet.com/)** | **[NEWSROOM FELLOW (PART TIME)](https://jobright.ai/jobs/info/6adfd8a7065c4e77efafc36b?utm_campaign=1053&utm_source=git)** | Dubuque, IA, United States | On Site | Dec 07 |
 | **[Bench Banter Blog & Legal Journal](https://benchbanter.base44.app/)** | **[Legal Journalism & Writing Intern](https://jobright.ai/jobs/info/6b177daa37079c74d55874a9?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 07 |
@@ -67,7 +68,6 @@ For a complete list, click the following sortable link below:
 | **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 07 |
 | **[Bismarck Larks Baseball Club](https://linktr.ee/bismarcklarks)** | **[Events Operations Intern (Experience Intern)](https://jobright.ai/jobs/info/6b17347cbacfefb9f725d833?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 07 |
 | **[Escape™ App AI](https://escapeapp.ai)** | **[Character Animator Intern](https://jobright.ai/jobs/info/6b173339de7588c096cb0cad?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 07 |
-| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[Museum of Natural Science Internship](https://jobright.ai/jobs/info/6b16f3b7cdbb1ec8fa4a9c2a?utm_campaign=1053&utm_source=git)** | North Carolina, United States | On Site | Dec 07 |
 | **[NBCUniversal](https://www.nbcuniversal.com)** | **[NBC Connecticut Digital Producer Intern - Summer 2027](https://jobright.ai/jobs/info/6b16ec670e5f00f17d068dba?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 07 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[A/V Production Technology Intern](https://jobright.ai/jobs/info/6b16d4b81b008128d0cd2c06?utm_campaign=1053&utm_source=git)** | McDowell County, North Carolina, United States | Hybrid | Dec 07 |
