@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Bismarck Larks Baseball Club](https://linktr.ee/bismarcklarks)** | **[Summer 2027 - Content Creator & Camera Operator Intern (Free Housing)](https://jobright.ai/jobs/info/6b183084d3076a5cf9aa03fb?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
+| ↳ | **[Summer 2027 - Broadcast Camera Director & Video Creation Intern (Free Housing)](https://jobright.ai/jobs/info/6b18305ea9b2dca430af0027?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
+| **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af7ec3134e2d29dcb7525bf?utm_campaign=1053&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 08 |
 | **[Social View Agency](https://socialviewagency.com)** | **[Social Media Videographer Intern](https://jobright.ai/jobs/info/6b180a56d3076a5cf9a9f068?utm_campaign=1053&utm_source=git)** | Las Vegas Metropolitan Area, United States | Hybrid | Dec 08 |
 | **[Audacy, Inc.](https://audacyinc.com/)** | **[Winter/Spring Internship](https://jobright.ai/jobs/info/6b0ddad4f91499900ee5a152?utm_campaign=1053&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 08 |
 | **[Freeman Company](https://freemancreacion.com)** | **[2027 TFC Summer Internship - Event & Exhibit Services](https://jobright.ai/jobs/info/6ac40d1b8ff3fb9b3bc83cc3?utm_campaign=1053&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 08 |
@@ -134,5 +137,4 @@ For a complete list, click the following sortable link below:
 | **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
 | ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | **[Disney Entertainment](https://www.dgepress.com)** | **[Hulu Originals Documentary Development Intern, Spring 2027](https://jobright.ai/jobs/info/6b10ce4f21c4a2a667e9472b?utm_campaign=1053&utm_source=git)** | Burbank, CA, United States | On Site | Dec 01 |
-| **[Paul Smith](https://www.paulsmith.co.uk)** | **[Press & VIP, Intern - Los Angeles](https://jobright.ai/jobs/info/6b0f6355adb1c9c7ace6cc6f?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
