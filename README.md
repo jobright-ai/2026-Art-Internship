@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
 | **[Temecula City Lifestyle](www.citylifestyle.com/temecula)** | **[Editorial Internship](https://jobright.ai/jobs/info/6b186eac6e492f1d10aa9793?utm_campaign=1053&utm_source=git)** | Temecula, CA, United States | Hybrid | Dec 08 |
 | **[Marin Theatre](https://www.marintheatre.org)** | **[Arts Leadership Training Program Intern](https://jobright.ai/jobs/info/6b186b766e492f1d10aa93ea?utm_campaign=1053&utm_source=git)** | Mill Valley, CA, United States | On Site | Dec 08 |
 | **[Girl Scouts of Eastern Iowa and Western Illinois](https://www.girlscoutstoday.org/)** | **[Events & Experience Intern](https://jobright.ai/jobs/info/6b186aeb6e492f1d10aa936f?utm_campaign=1053&utm_source=git)** | Bettendorf, IA, United States | On Site | Dec 08 |
