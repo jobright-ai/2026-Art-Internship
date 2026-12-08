@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Temecula City Lifestyle](www.citylifestyle.com/temecula)** | **[Editorial Internship](https://jobright.ai/jobs/info/6b186eac6e492f1d10aa9793?utm_campaign=1053&utm_source=git)** | Temecula, CA, United States | Hybrid | Dec 08 |
+| **[Marin Theatre](https://www.marintheatre.org)** | **[Arts Leadership Training Program Intern](https://jobright.ai/jobs/info/6b186b766e492f1d10aa93ea?utm_campaign=1053&utm_source=git)** | Mill Valley, CA, United States | On Site | Dec 08 |
+| **[Girl Scouts of Eastern Iowa and Western Illinois](https://www.girlscoutstoday.org/)** | **[Events & Experience Intern](https://jobright.ai/jobs/info/6b186aeb6e492f1d10aa936f?utm_campaign=1053&utm_source=git)** | Bettendorf, IA, United States | On Site | Dec 08 |
+| ↳ | **[Events & Experience Intern](https://jobright.ai/jobs/info/6b186aa5a54f2b9c74e672ec?utm_campaign=1053&utm_source=git)** | Cedar Rapids, IA, United States | On Site | Dec 08 |
 | **[Hut 8](https://hut8.com)** | **[Videographer & Editor, Intern](https://jobright.ai/jobs/info/6b186409a54f2b9c74e66ecb?utm_campaign=1053&utm_source=git)** | Miami, FL, United States | On Site | Dec 08 |
 | **[Hearst](http://www.hearst.com)** | **[Temporary Editorial Intern, Delish](https://jobright.ai/jobs/info/6b1861aa125a56f8b6ca2af1?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 08 |
 | **[Klick](https://www.klick.com)** | **[Associate Video Editor, Summer 2027](https://jobright.ai/jobs/info/6b1858b2a54f2b9c74e66884?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
@@ -138,5 +142,4 @@ For a complete list, click the following sortable link below:
 | **[Loyalty Clubs](https://loyaltyclubs.us/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b103ced311724ec505f6bae?utm_campaign=1053&utm_source=git)** | Florida, United States | On Site | Dec 02 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Digital Content Intern, Unpaid](https://jobright.ai/jobs/info/6aba9ed7ad8589219ef7e4ef?utm_campaign=1053&utm_source=git)** | Shreveport, Louisiana, United States | On Site | Dec 02 |
 | **[Sinclair Inc.](http://sbgi.net)** | **[News Intern (Low Country Live)](https://jobright.ai/jobs/info/6af32c127c81de7a524bcc88?utm_campaign=1053&utm_source=git)** | Mount Pleasant, SC, United States | On Site | Dec 02 |
-| **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f58df31395938f8c40758?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
