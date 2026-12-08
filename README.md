@@ -138,5 +138,4 @@ For a complete list, click the following sortable link below:
 | **[KQED](http://www.kqed.org)** | **[Visual Journalism Intern](https://jobright.ai/jobs/info/6b0f4e44f9455b0083ac0f7c?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 01 |
 | **[People Inc.](https://www.people.inc/)** | **[Editorial Intern, People](https://jobright.ai/jobs/info/6b0f2ea13537ca63765f4e5c?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[MATTE Projects](https://matteprojects.com/)** | **[Post Production Edit Intern - Winter/Spring 2027](https://jobright.ai/jobs/info/6ae8c12afb2cd420ace686c5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 01 |
-| **[Chautauqua Institution](https://www.chq.org)** | **[Foundation Events & Hospitality Intern (Foundation)/Seasonal Employment](https://jobright.ai/jobs/info/6b0f0a6e7e6652edfa94e189?utm_campaign=1053&utm_source=git)** | Chautauqua, NY, United States | On Site | Dec 01 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
