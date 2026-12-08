@@ -57,9 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
 | **[Woodward Communications, Inc.](https://www.wcinet.com/)** | **[NEWSROOM FELLOW (PART TIME)](https://jobright.ai/jobs/info/6adfd8a7065c4e77efafc36b?utm_campaign=1053&utm_source=git)** | Dubuque, IA, United States | On Site | Dec 07 |
 | **[Bench Banter Blog & Legal Journal](https://benchbanter.base44.app/)** | **[Legal Journalism & Writing Intern](https://jobright.ai/jobs/info/6b177daa37079c74d55874a9?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 07 |
-| **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
 | **[LOOP Magazine](https://loopmag.co/)** | **[Editorial Intern](https://jobright.ai/jobs/info/6b175215d3076a5cf9a9bba8?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 07 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Museum Editorial Summer Intern](https://jobright.ai/jobs/info/6b17488cb9f85466568f5257?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 07 |
 | **[Lifeway Christian Resources](https://wordsearchbible.lifeway.com/)** | **[Summer Internship /Editor - Magazine & Devotionals](https://jobright.ai/jobs/info/6b04ab3f7fd2e33bde096489?utm_campaign=1053&utm_source=git)** | Contiguous United States | Remote | Dec 07 |
@@ -127,8 +127,8 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Digital Content Intern, Unpaid](https://jobright.ai/jobs/info/6aba9ed7ad8589219ef7e4ef?utm_campaign=1053&utm_source=git)** | Shreveport, Louisiana, United States | On Site | Dec 02 |
 | **[Sinclair Inc.](http://sbgi.net)** | **[News Intern (Low Country Live)](https://jobright.ai/jobs/info/6af32c127c81de7a524bcc88?utm_campaign=1053&utm_source=git)** | Mount Pleasant, SC, United States | On Site | Dec 02 |
 | **[Sealaska](http://www.sealaska.com/)** | **[Seacoast Trust Storytelling and Engagement Intern (Spruce Root) - Summer 2027](https://jobright.ai/jobs/info/6b0f58df31395938f8c40758?utm_campaign=1053&utm_source=git)** | Sitka, AK, United States | Remote | Dec 01 |
-| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
-| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
+| **[Infinity Ward](http://www.infinityward.com/)** | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b1106b1a82eed946e876c1e?utm_campaign=1053&utm_source=git)** | Woodland Hills, California, United States | On Site | Dec 01 |
+| ↳ | **[Activision 2027 Summer Internships - Tech Animation](https://jobright.ai/jobs/info/6b10abbc7b95ec2d6bf954e6?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 01 |
 | **[Disney Entertainment](https://www.dgepress.com)** | **[Hulu Originals Documentary Development Intern, Spring 2027](https://jobright.ai/jobs/info/6b10ce4f21c4a2a667e9472b?utm_campaign=1053&utm_source=git)** | Burbank, CA, United States | On Site | Dec 01 |
 | **[Paul Smith](https://www.paulsmith.co.uk)** | **[Press & VIP, Intern - Los Angeles](https://jobright.ai/jobs/info/6b0f6355adb1c9c7ace6cc6f?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 01 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 01 |
