@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Videography Summer Internship Program](https://jobright.ai/jobs/info/6b1890d8125a56f8b6ca48bb?utm_campaign=1053&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 08 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 08 |
+| **[Atlanta Gladiators](http://atlantagladiators.com)** | **[Videography Intern: In Season](https://jobright.ai/jobs/info/6b18875c125a56f8b6ca41a8?utm_campaign=1053&utm_source=git)** | Duluth, GA, United States | Hybrid | Dec 08 |
+| **[PBS39](https://www.wlvt.org/)** | **[Production Intern](https://jobright.ai/jobs/info/6b1835856e492f1d10aa6cce?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 08 |
 | **[Temecula City Lifestyle](www.citylifestyle.com/temecula)** | **[Editorial Internship](https://jobright.ai/jobs/info/6b186eac6e492f1d10aa9793?utm_campaign=1053&utm_source=git)** | Temecula, CA, United States | Hybrid | Dec 08 |
 | **[Marin Theatre](https://www.marintheatre.org)** | **[Arts Leadership Training Program Intern](https://jobright.ai/jobs/info/6b186b766e492f1d10aa93ea?utm_campaign=1053&utm_source=git)** | Mill Valley, CA, United States | On Site | Dec 08 |
 | **[Girl Scouts of Eastern Iowa and Western Illinois](https://www.girlscoutstoday.org/)** | **[Events & Experience Intern](https://jobright.ai/jobs/info/6b186aeb6e492f1d10aa936f?utm_campaign=1053&utm_source=git)** | Bettendorf, IA, United States | On Site | Dec 08 |
@@ -74,7 +77,6 @@ For a complete list, click the following sortable link below:
 | **[Social View Agency](https://socialviewagency.com)** | **[Social Media Videographer Intern](https://jobright.ai/jobs/info/6b180a56d3076a5cf9a9f068?utm_campaign=1053&utm_source=git)** | Las Vegas Metropolitan Area, United States | Hybrid | Dec 08 |
 | **[Audacy, Inc.](https://audacyinc.com/)** | **[Winter/Spring Internship](https://jobright.ai/jobs/info/6b0ddad4f91499900ee5a152?utm_campaign=1053&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 08 |
 | **[Freeman Company](https://freemancreacion.com)** | **[2027 TFC Summer Internship - Event & Exhibit Services](https://jobright.ai/jobs/info/6ac40d1b8ff3fb9b3bc83cc3?utm_campaign=1053&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 08 |
-| **[PBS39](https://www.wlvt.org/)** | **[Production Intern](https://jobright.ai/jobs/info/6b1835856e492f1d10aa6cce?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 08 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 08 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Editorial Intern, Quanta Books](https://jobright.ai/jobs/info/6afb8220c96cba79575bf8c3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
