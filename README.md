@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 09 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Dec 08 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Videography Summer Internship Program](https://jobright.ai/jobs/info/6b1890d8a54f2b9c74e68a77?utm_campaign=1053&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 08 |
@@ -81,7 +82,6 @@ For a complete list, click the following sortable link below:
 | **[Social View Agency](https://socialviewagency.com)** | **[Social Media Videographer Intern](https://jobright.ai/jobs/info/6b180a56d3076a5cf9a9f068?utm_campaign=1053&utm_source=git)** | Las Vegas Metropolitan Area, United States | Hybrid | Dec 08 |
 | **[Audacy, Inc.](https://audacyinc.com/)** | **[Winter/Spring Internship](https://jobright.ai/jobs/info/6b0ddad4f91499900ee5a152?utm_campaign=1053&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 08 |
 | **[Freeman Company](https://freemancreacion.com)** | **[2027 TFC Summer Internship - Event & Exhibit Services](https://jobright.ai/jobs/info/6ac40d1b8ff3fb9b3bc83cc3?utm_campaign=1053&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 08 |
-| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 08 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Editorial Intern, Quanta Books](https://jobright.ai/jobs/info/6afb8220c96cba79575bf8c3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
 | **[Woodward Communications, Inc.](https://www.wcinet.com/)** | **[NEWSROOM FELLOW (PART TIME)](https://jobright.ai/jobs/info/6adfd8a7065c4e77efafc36b?utm_campaign=1053&utm_source=git)** | Dubuque, IA, United States | On Site | Dec 07 |
