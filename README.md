@@ -140,5 +140,4 @@ For a complete list, click the following sortable link below:
 | **[Reading Royals](https://royalshockey.com)** | **[Video Production + Game Presentation Internship (Winter 2027)](https://jobright.ai/jobs/info/6b10a6c2277b2b5c22f489ab?utm_campaign=1053&utm_source=git)** | Reading, PA, United States | On Site | Dec 02 |
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 02 |
 | **[Vinci Games](https://www.blacktophoopsvr.com)** | **[Content Creator Intern – Ruffnauts: New Frontiers (Social VR Game, TikTok)](https://jobright.ai/jobs/info/6b109e0147161f4e18f5dcf8?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 02 |
-| **[Mind, Brain, Body Lab](https://rewriteandrise.com/)** | **[Content Videographer & Social Media Intern](https://jobright.ai/jobs/info/6b105d4b0e58d1ef57a41f81?utm_campaign=1053&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
