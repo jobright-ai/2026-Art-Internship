@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Dec 08 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Videography Summer Internship Program](https://jobright.ai/jobs/info/6b1890d8a54f2b9c74e68a77?utm_campaign=1053&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 08 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Photography & Videography](https://jobright.ai/jobs/info/6b186379125a56f8b6ca2b97?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 08 |
@@ -114,8 +115,8 @@ For a complete list, click the following sortable link below:
 | **[New York Post](http://nypost.com/)** | **[Digital News Production Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1318861d0a5ca530b407af?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | ↳ | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[NEBCO, Inc.](http://nebcoinc.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b132a091d0a5ca530b41615?utm_campaign=1053&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 04 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
-| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | **[Place Showroom](http://placeshowroom.com)** | **[Fashion Showroom Intern](https://jobright.ai/jobs/info/6b13f78d77e3753873e201b7?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[iHeartMedia](http://iheartmedia.com)** | **[National Programming Group Intern](https://jobright.ai/jobs/info/6b12fde027e95e21ac715c6b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[New York Post](http://nypost.com/)** | **[Decider Features Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b12f4617a4d7d5d6e91adb3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
