@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 09 |
+| ↳ | **[Media Production Intern (In- Person) Spring 2027](https://jobright.ai/jobs/info/6afb81d0c96cba79575bf870?utm_campaign=1053&utm_source=git)** | Mobile, AL, United States | On Site | Dec 09 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 09 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Dec 08 |
@@ -138,6 +140,4 @@ For a complete list, click the following sortable link below:
 | **[NESN](http://nesn.com)** | **[Creative Services Post-Production Intern - Summer/Fall 2026](https://jobright.ai/jobs/info/6b12dad7593d8542eff51615?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 03 |
 | **[WETA](https://weta.org/)** | **[Digital Media: Local History Intern (Full-Time)](https://jobright.ai/jobs/info/6b112f0e277b2b5c22f4b18b?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 03 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Multimedia Summer Intern](https://jobright.ai/jobs/info/6b1085ff0e58d1ef57a43aeb?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 02 |
-| **[Reading Royals](https://royalshockey.com)** | **[Video Production + Game Presentation Internship (Winter 2027)](https://jobright.ai/jobs/info/6b10a6c2277b2b5c22f489ab?utm_campaign=1053&utm_source=git)** | Reading, PA, United States | On Site | Dec 02 |
-| **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
