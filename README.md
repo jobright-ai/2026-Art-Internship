@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Lumerse Studio](https://www.lumerse.studio)** | **[Film, Digital Media & Spatial Capture Intern](https://jobright.ai/jobs/info/6b1ad1fb49662caa721adb59?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | Hybrid | Dec 10 |
+| **[KING Hoops United](https://www.kinghoops.org)** | **[Sports Media & Videography Intern](https://jobright.ai/jobs/info/6b1ad10ce958dcd034884f11?utm_campaign=1053&utm_source=git)** | New York City metropolitan area, United States | On Site | Dec 10 |
+| **[Wilson Sporting Goods Co.](http://www.wilson.com)** | **[Digital AEO Intern](https://jobright.ai/jobs/info/6afe051f8cffea7c97c8f5d9?utm_campaign=1053&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 10 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 10 |
 | **[Unrivaled Sports](https://www.unrivaledsports.com)** | **[Events and Experiences Internship](https://jobright.ai/jobs/info/6af590bc79862a378dcec808?utm_campaign=1053&utm_source=git)** | Oneonta, NY, United States | On Site | Dec 10 |
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
@@ -86,7 +89,6 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 09 |
 | **[Lehigh Valley Public Media](https://www.lehighvalleypublicmedia.org/)** | **[Production Intern](https://jobright.ai/jobs/info/6b19ff638efeb8502719b3cf?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 09 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
-| **[Hearst Magazines](http://www.hearst.com/magazines)** | **[Temporary Editorial Intern, Delish](https://jobright.ai/jobs/info/6b1a7bf062673928271b906a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 08 |
 | **[Diamond Baseball Holdings](http://diamondbaseballholdings.com/)** | **[Intern, Video Production (58567)](https://jobright.ai/jobs/info/6b0614eb45a65b5da366e28a?utm_campaign=1053&utm_source=git)** | Rome, GA, United States | On Site | Dec 08 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Dec 08 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Videography Summer Internship Program](https://jobright.ai/jobs/info/6b1890d8a54f2b9c74e68a77?utm_campaign=1053&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 08 |
