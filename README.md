@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Graduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b19fead5365b0e8b5b44029?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
 | **[New York Public Radio](http://www.nypublicradio.org)** | **[WQXR Alfred and Carole Schonberger Internship](https://jobright.ai/jobs/info/6afcb463e0cdcfc91142ecac?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 09 |
 | ↳ | **[Media Production Intern (In- Person) Spring 2027](https://jobright.ai/jobs/info/6afb81d0c96cba79575bf870?utm_campaign=1053&utm_source=git)** | Mobile, AL, United States | On Site | Dec 09 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 09 |
+| **[Lehigh Valley Public Media](https://www.lehighvalleypublicmedia.org/)** | **[Production Intern](https://jobright.ai/jobs/info/6b19ff638efeb8502719b3cf?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 09 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
 | **[Schindler Elevator Corporation (U.S.)](http://www.schindler.com/)** | **[Film & Media Associate Intern](https://jobright.ai/jobs/info/6b0ddfecc5b0bc482623f7c8?utm_campaign=1053&utm_source=git)** | Holland, OH, United States | On Site | Dec 08 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Videography Summer Internship Program](https://jobright.ai/jobs/info/6b1890d8a54f2b9c74e68a77?utm_campaign=1053&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 08 |
@@ -133,6 +135,4 @@ For a complete list, click the following sortable link below:
 | **[Sightline Media Group](http://sightlinemediagroup.com/)** | **[Editorial Intern, Military Times](https://jobright.ai/jobs/info/6acc5672a56e5406e57bd70d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | Remote | Dec 03 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Lifestyle Show Spring Semester Intern](https://jobright.ai/jobs/info/6ad8d2e939284cd5242809db?utm_campaign=1053&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 03 |
 | ↳ | **[Intern/News](https://jobright.ai/jobs/info/6a52fd288ef95364ead909bd?utm_campaign=1053&utm_source=git)** | Panama City, FL, United States | On Site | Dec 03 |
-| **[Japan Society](http://www.japansociety.org)** | **[Performing Arts Intern, Winter/Spring 2027](https://jobright.ai/jobs/info/6b13d81a05340fd786c51ab1?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
-| **[NESN](http://nesn.com)** | **[Creative Services Post-Production Intern - Summer/Fall 2026](https://jobright.ai/jobs/info/6b12dad7593d8542eff51615?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
