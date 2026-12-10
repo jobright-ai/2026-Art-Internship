@@ -58,8 +58,8 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
+| **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Intern / Clipping & Short-Form Video](https://jobright.ai/jobs/info/6b1a48c5251d77672327e9ed?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Director's Office Internship](https://jobright.ai/jobs/info/6b1a315363a63eb5748ece90?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
@@ -137,8 +137,8 @@ For a complete list, click the following sortable link below:
 | **[New York Post](http://nypost.com/)** | **[Digital News Production Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1318861d0a5ca530b407af?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | ↳ | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[NEBCO, Inc.](http://nebcoinc.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b132a091d0a5ca530b41615?utm_campaign=1053&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 04 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
-| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | **[Place Showroom](http://placeshowroom.com)** | **[Fashion Showroom Intern](https://jobright.ai/jobs/info/6b13f78d77e3753873e201b7?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[iHeartMedia](http://iheartmedia.com)** | **[National Programming Group Intern](https://jobright.ai/jobs/info/6b12fde027e95e21ac715c6b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | **[New York Post](http://nypost.com/)** | **[Decider Features Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b12f4617a4d7d5d6e91adb3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
