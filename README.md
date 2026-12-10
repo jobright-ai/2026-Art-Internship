@@ -59,8 +59,8 @@ For a complete list, click the following sortable link below:
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Vent Now](https://www.ventnow.ai/)** | **[Intern / Clipping & Short-Form Video](https://jobright.ai/jobs/info/6b1a48c5251d77672327e9ed?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Director's Office Internship](https://jobright.ai/jobs/info/6b1a315363a63eb5748ece90?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editor Intern](https://jobright.ai/jobs/info/6b1a25cf82dc2339512e395f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 09 |
 | **[Yumlish](https://yumlish.com/)** | **[Podcast Intern](https://jobright.ai/jobs/info/6b1a1fda63a63eb5748ec6c3?utm_campaign=1053&utm_source=git)** | Dallas, TX, United States | Remote | Dec 09 |
@@ -75,6 +75,7 @@ For a complete list, click the following sortable link below:
 | **[Emerson Collective](http://emersoncollective.com)** | **[Summer Intern, Experience: Events Production](https://jobright.ai/jobs/info/6b1a0d3ba6d9897b41ee98aa?utm_campaign=1053&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 09 |
 | **[Himalaya Wellness USA](https://himalayausa.com/)** | **[Spring Intern](https://jobright.ai/jobs/info/6b1a0963b5b265c4efdb977c?utm_campaign=1053&utm_source=git)** | Sugar Land, TX, United States | Remote | Dec 09 |
 | **[New York Public Radio](http://www.nypublicradio.org)** | **[WQXR Alfred and Carole Schonberger Internship](https://jobright.ai/jobs/info/6afcb463e0cdcfc91142ecac?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
+| **[Washington Pavilion](https://www.washingtonpavilion.org/)** | **[Intern - Spotlight Theatre](https://jobright.ai/jobs/info/6b1a59acb93830dd54936a33?utm_campaign=1053&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 09 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 09 |
 | ↳ | **[Media Production Intern (In- Person) Spring 2027](https://jobright.ai/jobs/info/6afb81d0c96cba79575bf870?utm_campaign=1053&utm_source=git)** | Mobile, AL, United States | On Site | Dec 09 |
 | **[The Saint Paul Chamber Orchestra](https://www.thespco.org/)** | **[Orchestra Operations Intern](https://jobright.ai/jobs/info/6b1a095d488581ad6430d56c?utm_campaign=1053&utm_source=git)** | Saint Paul, MN, United States | On Site | Dec 09 |
@@ -147,5 +148,4 @@ For a complete list, click the following sortable link below:
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 03 |
 | **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - Content & Podcasts (Paid)](https://jobright.ai/jobs/info/6b11caa42334ce8f253c2588?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | ↳ | **[Spring 2027 Intern - Artist Management (Paid)](https://jobright.ai/jobs/info/6b11ca9bffcc4a68edc52801?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
-| **[Sightline Media Group](http://sightlinemediagroup.com/)** | **[Editorial Intern, Military Times](https://jobright.ai/jobs/info/6acc5672a56e5406e57bd70d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | Remote | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
