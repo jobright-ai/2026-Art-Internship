@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Short-Form Video Editor Intern (AI Tools)](https://jobright.ai/jobs/info/6b1a31bc63a63eb5748ece98?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 09 |
+| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Director's Office Internship](https://jobright.ai/jobs/info/6b1a315363a63eb5748ece90?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editor Intern](https://jobright.ai/jobs/info/6b1a25cf82dc2339512e395f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 09 |
 | **[Yumlish](https://yumlish.com/)** | **[Podcast Intern](https://jobright.ai/jobs/info/6b1a1fda63a63eb5748ec6c3?utm_campaign=1053&utm_source=git)** | Dallas, TX, United States | Remote | Dec 09 |
 | **[Girl Scouts of Citrus Council](https://www.citrus-gs.org/)** | **[Intern for the Girl Scout Experience Team](https://jobright.ai/jobs/info/6aaaaea78e1bf0f764af5a6c?utm_campaign=1053&utm_source=git)** | Orlando, FL, United States | On Site | Dec 09 |
@@ -67,10 +72,7 @@ For a complete list, click the following sortable link below:
 | **[HYBE AMERICAS](https://hybecorp.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b1a0d4b6b16408675914235?utm_campaign=1053&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 09 |
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Graduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b19fead5365b0e8b5b44029?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
 | **[Complex NTWRK](https://www.complex.com)** | **[Complex News Intern 2027- College Credit](https://jobright.ai/jobs/info/6b1a0efe488581ad6430daaa?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Emerson Collective](http://emersoncollective.com)** | **[Summer Intern, Experience: Events Production](https://jobright.ai/jobs/info/6b1a0d3ba6d9897b41ee98aa?utm_campaign=1053&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 09 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Himalaya Wellness USA](https://himalayausa.com/)** | **[Spring Intern](https://jobright.ai/jobs/info/6b1a0963b5b265c4efdb977c?utm_campaign=1053&utm_source=git)** | Sugar Land, TX, United States | Remote | Dec 09 |
 | **[New York Public Radio](http://www.nypublicradio.org)** | **[WQXR Alfred and Carole Schonberger Internship](https://jobright.ai/jobs/info/6afcb463e0cdcfc91142ecac?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 09 |
