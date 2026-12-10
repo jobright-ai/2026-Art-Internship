@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Unrivaled Sports](https://www.unrivaledsports.com)** | **[Events and Experiences Internship](https://jobright.ai/jobs/info/6af590bc79862a378dcec808?utm_campaign=1053&utm_source=git)** | Oneonta, NY, United States | On Site | Dec 10 |
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
