@@ -58,10 +58,9 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Vent Now](https://www.ventnow.ai/)** | **[Intern / Clipping & Short-Form Video](https://jobright.ai/jobs/info/6b1a48c5251d77672327e9ed?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 09 |
-| ↳ | **[Short-Form Video Editor Intern (AI Tools)](https://jobright.ai/jobs/info/6b1a31bc63a63eb5748ece98?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Director's Office Internship](https://jobright.ai/jobs/info/6b1a315363a63eb5748ece90?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editor Intern](https://jobright.ai/jobs/info/6b1a25cf82dc2339512e395f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 09 |
 | **[Yumlish](https://yumlish.com/)** | **[Podcast Intern](https://jobright.ai/jobs/info/6b1a1fda63a63eb5748ec6c3?utm_campaign=1053&utm_source=git)** | Dallas, TX, United States | Remote | Dec 09 |
