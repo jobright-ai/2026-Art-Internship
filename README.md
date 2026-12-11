@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b1c03edc556152b40920404?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 11 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Events Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966762673928271be9b5?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
 | ↳ | **[Mascot Program Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b965bb035ba9030387a0e?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -144,7 +145,4 @@ For a complete list, click the following sortable link below:
 | **[HumanKind](https://www.humankind.org)** | **[Videography and Podcast Production Intern](https://jobright.ai/jobs/info/6b13169264a918e3999f8121?utm_campaign=1053&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 04 |
 | **[News Corp](https://newscorp.com/)** | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1356aeb9c61e97cf3cf752?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 | ↳ | **[Decider Features Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1356abb9c61e97cf3cf74f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
-| **[New York Post](http://nypost.com/)** | **[Digital News Production Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1318861d0a5ca530b407af?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
-| ↳ | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
-| **[NEBCO, Inc.](http://nebcoinc.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b132a091d0a5ca530b41615?utm_campaign=1053&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
