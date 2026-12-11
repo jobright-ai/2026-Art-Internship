@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[American Fidelity](http://www.americanfidelity.com)** | **[Videographer Intern](https://jobright.ai/jobs/info/6aff774f865dbcc3f26fc8e3?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 11 |
 | **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b1c03edc556152b40920404?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 11 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Events Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966762673928271be9b5?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -65,6 +66,7 @@ For a complete list, click the following sortable link below:
 | **[Girl Scouts of Citrus Council](https://www.citrus-gs.org/)** | **[Position: Intern for the Girl Scout Experience Team](https://jobright.ai/jobs/info/6aaaaea78e1bf0f764af5a6c?utm_campaign=1053&utm_source=git)** | Orlando, FL, United States | On Site | Dec 10 |
 | **[Jenny Yoo Collection](https://www.jennyyoo.com)** | **[Spring 2027 Fabric Intern](https://jobright.ai/jobs/info/6b1b445062673928271bd3ae?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[Rocket](https://www.rocketcompanies.com)** | **[Post-Production Intern - Summer 2027](https://jobright.ai/jobs/info/6b1af25d8bc4b81ca059dde7?utm_campaign=1053&utm_source=git)** | Detroit, MI, United States | On Site | Dec 10 |
+| **[National Education Association](http://www.nea.org)** | **[NEA Media Intern - Center for Communications (Spring 2027)](https://jobright.ai/jobs/info/6b1c1e66be37db81c2bc6760?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 10 |
 | **[Complex NTWRK](https://www.complex.com)** | **[Editor Video Production Management Intern - College Credit 2027](https://jobright.ai/jobs/info/6b11b2413a8d78505c9be616?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[COLAB PK](https://www.colablosangeles.com/)** | **[Video Production & Editing Intern](https://jobright.ai/jobs/info/6b1b2962b24cbc6d6832c9d2?utm_campaign=1053&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | **[Encyclopaedia Britannica, Inc.](http://www.britannica.com/)** | **[Copy Editing Intern: Summer 2027](https://jobright.ai/jobs/info/6b1a0a2b35e133e07b9c045d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 10 |
@@ -143,6 +145,4 @@ For a complete list, click the following sortable link below:
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6abea1394ac55253f5d61a25?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 04 |
 | **[HumanKind](https://www.humankind.org)** | **[Videography and Podcast Production Intern](https://jobright.ai/jobs/info/6b13169264a918e3999f8121?utm_campaign=1053&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 04 |
-| **[News Corp](https://newscorp.com/)** | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1356aeb9c61e97cf3cf752?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
-| ↳ | **[Decider Features Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1356abb9c61e97cf3cf74f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
