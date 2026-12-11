@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 11 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Media Intern - Center for Communications (Spring 2027)](https://jobright.ai/jobs/info/6b1c1e66be37db81c2bc6760?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 11 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Social /Shark Content Studio Spring 2027 (January to June 2027)](https://jobright.ai/jobs/info/6b1c3779f37a0e9d31bf6705?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 11 |
 | **[Gift](https://www.shine.gift)** | **[Food Creator Community Intern](https://jobright.ai/jobs/info/6b1c3555f37a0e9d31bf6626?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 11 |
@@ -82,8 +83,8 @@ For a complete list, click the following sortable link below:
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[OH LA LA CHERI A brand of Ascension Lingerie LLC](https://ohlalacheri.com)** | **[Intern – Fashion Apparel Production](https://jobright.ai/jobs/info/6b1a28b2acbb325ef720804c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Undergraduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b1a278647779124769ade62?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
@@ -146,5 +147,4 @@ For a complete list, click the following sortable link below:
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 05 |
 | **[American Enterprise Institute](http://www.aei.org)** | **[Spring Intern: Editing Services](https://jobright.ai/jobs/info/6ab6b64fc6fe0dec811a64a8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6abea1394ac55253f5d61a25?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
-| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
