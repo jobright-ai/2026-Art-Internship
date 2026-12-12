@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NKSFB](https://dwabiz.com)** | **[Music Royalty - Intern](https://jobright.ai/jobs/info/6b1c8704be37db81c2bc8885?utm_campaign=1053&utm_source=git)** | Encino, California, United States | On Site | Dec 11 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
 | **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 11 |
@@ -67,7 +68,6 @@ For a complete list, click the following sortable link below:
 | **[SharkNinja](http://www.sharkninja.com)** | **[Social /Shark Content Studio Spring 2027 (January to June 2027)](https://jobright.ai/jobs/info/6b1c3779f37a0e9d31bf6705?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 11 |
 | **[Gift](https://www.shine.gift)** | **[Food Creator Community Intern](https://jobright.ai/jobs/info/6b1c3555f37a0e9d31bf6626?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 11 |
 | **[NESN](http://nesn.com)** | **[Dining Playbook/Meet Boston Intern - Spring 2027 Semester](https://jobright.ai/jobs/info/6b1c310dca2a1f46a5943860?utm_campaign=1053&utm_source=git)** | Watertown, MA, United States | On Site | Dec 11 |
-| **[NKSFB](https://dwabiz.com)** | **[Music Royalty - Intern](https://jobright.ai/jobs/info/6b1c8704be37db81c2bc8885?utm_campaign=1053&utm_source=git)** | Encino, California, United States | On Site | Dec 11 |
 | **[American Fidelity](http://www.americanfidelity.com)** | **[Videographer Intern](https://jobright.ai/jobs/info/6aff774f865dbcc3f26fc8e3?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 11 |
 | **[The Frick Collection](http://www.frick.org/)** | **[Special Events Internship](https://jobright.ai/jobs/info/6b1c6c0a75a7562d0085ce06?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Editorial Internship for External Affairs](https://jobright.ai/jobs/info/6b1c6c0a4818b9566e31a016?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
@@ -91,8 +91,8 @@ For a complete list, click the following sortable link below:
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[OH LA LA CHERI A brand of Ascension Lingerie LLC](https://ohlalacheri.com)** | **[Intern – Fashion Apparel Production](https://jobright.ai/jobs/info/6b1a28b2acbb325ef720804c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Undergraduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b1a278647779124769ade62?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
@@ -150,5 +150,4 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY Unpaid Digital Intern, Spring 2027](https://jobright.ai/jobs/info/6abee9b9d9621c5b283924da?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 06 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Video and Interactive Training Production Intern - Ditch Witch](https://jobright.ai/jobs/info/6aa3aa4c959a10d7230d3185?utm_campaign=1053&utm_source=git)** | Perry, OK, United States | On Site | Dec 06 |
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY-TV 10 Unpaid CTV Streaming Content Production Intern, Spring 2027](https://jobright.ai/jobs/info/6ad194ea9c2b265c6799ab4e?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 05 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
