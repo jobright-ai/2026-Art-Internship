@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
 | **[D.C. United](http://dcunited.com)** | **[Match Presentation Internship - Spring 2027](https://jobright.ai/jobs/info/6b1c81164818b9566e31a5e8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[The University of New Mexico Health Sciences Center](https://hsc.unm.edu/)** | **[Communication Intern](https://jobright.ai/jobs/info/6b1c748975a7562d0085cf97?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 11 |
@@ -70,7 +71,6 @@ For a complete list, click the following sortable link below:
 | **[The Frick Collection](http://www.frick.org/)** | **[Special Events Internship](https://jobright.ai/jobs/info/6b1c6c0a75a7562d0085ce06?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Editorial Internship for External Affairs](https://jobright.ai/jobs/info/6b1c6c0a4818b9566e31a016?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | ↳ | **[Media Production & Audio-Visual Services Internship](https://jobright.ai/jobs/info/6b1c6654ca2a1f46a5944a22?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b1c03edc556152b40920404?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 11 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Events Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966762673928271be9b5?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
 | ↳ | **[Mascot Program Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b965bb035ba9030387a0e?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -90,8 +90,8 @@ For a complete list, click the following sortable link below:
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[OH LA LA CHERI A brand of Ascension Lingerie LLC](https://ohlalacheri.com)** | **[Intern – Fashion Apparel Production](https://jobright.ai/jobs/info/6b1a28b2acbb325ef720804c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Undergraduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b1a278647779124769ade62?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
