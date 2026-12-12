@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 11 |
 | **[D.C. United](http://dcunited.com)** | **[Match Presentation Internship - Spring 2027](https://jobright.ai/jobs/info/6b1c81164818b9566e31a5e8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[The University of New Mexico Health Sciences Center](https://hsc.unm.edu/)** | **[Communication Intern](https://jobright.ai/jobs/info/6b1c748975a7562d0085cf97?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 11 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 11 |
@@ -153,5 +153,4 @@ For a complete list, click the following sortable link below:
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY-TV 10 Unpaid CTV Streaming Content Production Intern, Spring 2027](https://jobright.ai/jobs/info/6ad194ea9c2b265c6799ab4e?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 05 |
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 05 |
-| **[American Enterprise Institute](http://www.aei.org)** | **[Spring Intern: Editing Services](https://jobright.ai/jobs/info/6ab6b64fc6fe0dec811a64a8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
