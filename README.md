@@ -57,13 +57,16 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The University of New Mexico Health Sciences Center](https://hsc.unm.edu/)** | **[Communication Intern](https://jobright.ai/jobs/info/6b1c748975a7562d0085cf97?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 11 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 11 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Media Intern - Center for Communications (Spring 2027)](https://jobright.ai/jobs/info/6b1c1e66be37db81c2bc6760?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 11 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Social /Shark Content Studio Spring 2027 (January to June 2027)](https://jobright.ai/jobs/info/6b1c3779f37a0e9d31bf6705?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 11 |
 | **[Gift](https://www.shine.gift)** | **[Food Creator Community Intern](https://jobright.ai/jobs/info/6b1c3555f37a0e9d31bf6626?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 11 |
 | **[NESN](http://nesn.com)** | **[Dining Playbook/Meet Boston Intern - Spring 2027 Semester](https://jobright.ai/jobs/info/6b1c310dca2a1f46a5943860?utm_campaign=1053&utm_source=git)** | Watertown, MA, United States | On Site | Dec 11 |
 | **[American Fidelity](http://www.americanfidelity.com)** | **[Videographer Intern](https://jobright.ai/jobs/info/6aff774f865dbcc3f26fc8e3?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 11 |
-| **[The Frick Collection](http://www.frick.org/)** | **[Media Production & Audio-Visual Services Internship](https://jobright.ai/jobs/info/6b1c6654ca2a1f46a5944a22?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| **[The Frick Collection](http://www.frick.org/)** | **[Special Events Internship](https://jobright.ai/jobs/info/6b1c6c0a75a7562d0085ce06?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Editorial Internship for External Affairs](https://jobright.ai/jobs/info/6b1c6c0a4818b9566e31a016?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
+| ↳ | **[Media Production & Audio-Visual Services Internship](https://jobright.ai/jobs/info/6b1c6654ca2a1f46a5944a22?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
 | **[Hustle Magazine](www.thehustlemagazine.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b1c03edc556152b40920404?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 11 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 11 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Events Intern (2027-2028 Season)](https://jobright.ai/jobs/info/6b1b966762673928271be9b5?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 10 |
@@ -147,5 +150,4 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[WAVY-TV 10 Unpaid CTV Streaming Content Production Intern, Spring 2027](https://jobright.ai/jobs/info/6ad194ea9c2b265c6799ab4e?utm_campaign=1053&utm_source=git)** | Portsmouth, VA, United States | On Site | Dec 05 |
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 05 |
 | **[American Enterprise Institute](http://www.aei.org)** | **[Spring Intern: Editing Services](https://jobright.ai/jobs/info/6ab6b64fc6fe0dec811a64a8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6abea1394ac55253f5d61a25?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
