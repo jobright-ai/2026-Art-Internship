@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Sports Intern- Fall 2026](https://jobright.ai/jobs/info/6ae74b56bad9293a40a4203e?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 14 |
+| **[WACOAN-Waco's Magazine](https://www.wacoan.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6b1ffde322255db1d5b29482?utm_campaign=1053&utm_source=git)** | Waco, TX, United States | On Site | Dec 14 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Production](https://jobright.ai/jobs/info/6b1ff43b5db7d5b781939e2a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 14 |
 | **[Savannah River Nuclear Solutions](http://www.savannahrivernuclearsolutions.com)** | **[Summer Intern - Multimedia Specialist](https://jobright.ai/jobs/info/6b1fec6aa3e8a71b2c7ddd47?utm_campaign=1053&utm_source=git)** | Aiken, SC, United States | On Site | Dec 14 |
@@ -64,6 +66,7 @@ For a complete list, click the following sortable link below:
 | **[Wilderness Resort in Wisconsin Dells](https://www.wildernessresort.com)** | **[Golf Operations Internship Summer 2027](https://jobright.ai/jobs/info/6b1f9c51e336e7f922a2a0be?utm_campaign=1053&utm_source=git)** | Wisconsin Dells, WI, United States | On Site | Dec 13 |
 | **[Marin Theatre](https://www.marintheatre.org)** | **[Arts Leadership Training Program Intern](https://jobright.ai/jobs/info/6b1f82bf0f54700d3388bf82?utm_campaign=1053&utm_source=git)** | Mill Valley, CA, United States | On Site | Dec 13 |
 | **[Trenton Ironhawks](www.trentonironhawks.com)** | **[Videography Internship](https://jobright.ai/jobs/info/6b1f810e22255db1d5b2881e?utm_campaign=1053&utm_source=git)** | Trenton, NJ, United States | On Site | Dec 13 |
+| **[Life Time Inc.](https://www.lifetime.life/)** | **[Editorial Content Strategy Intern](https://jobright.ai/jobs/info/6b200850b85f755e2216c9e9?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 13 |
 | **[Hasana, Inc.](https://shophasana.co.uk)** | **[Fashion Stylist Intern/Volunteer](https://jobright.ai/jobs/info/6b1ead84be37db81c2bcb404?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
 | **[New York Post](http://nypost.com/)** | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 12 |
@@ -79,8 +82,8 @@ For a complete list, click the following sortable link below:
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[NKSFB](https://dwabiz.com)** | **[Music Royalty - Intern](https://jobright.ai/jobs/info/6b1c8704be37db81c2bc8885?utm_campaign=1053&utm_source=git)** | Encino, California, United States | On Site | Dec 11 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Editorial Intern, Quanta Books](https://jobright.ai/jobs/info/6afb8220c96cba79575bf8c3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 07 |
 | **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Production Intern](https://jobright.ai/jobs/info/6b11f73d16fb26a9adf2e72b?utm_campaign=1053&utm_source=git)** | Chanhassen, MN, United States | On Site | Dec 07 |
-| **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Museum Editorial Summer Intern](https://jobright.ai/jobs/info/6b17488cb9f85466568f5257?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 07 |
-| **[Lifeway Christian Resources](https://wordsearchbible.lifeway.com/)** | **[Summer Internship /Editor - Magazine & Devotionals](https://jobright.ai/jobs/info/6b04ab3f7fd2e33bde096489?utm_campaign=1053&utm_source=git)** | Contiguous United States | Remote | Dec 07 |
-| **[Life Time Inc.](https://www.lifetime.life/)** | **[Multimedia Production Intern](https://jobright.ai/jobs/info/6b122e2dceef8eadd2d73793?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
