@@ -57,16 +57,17 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Life Time Inc.](https://www.lifetime.life/)** | **[Editorial Content Strategy Intern](https://jobright.ai/jobs/info/6b200850b85f755e2216c9e9?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 14 |
+| **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Production](https://jobright.ai/jobs/info/6b1ff43b5db7d5b781939e2a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
+| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 14 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Sports Intern- Fall 2026](https://jobright.ai/jobs/info/6ae74b56bad9293a40a4203e?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 14 |
 | **[WACOAN-Waco's Magazine](https://www.wacoan.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6b1ffde322255db1d5b29482?utm_campaign=1053&utm_source=git)** | Waco, TX, United States | On Site | Dec 14 |
-| **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Production](https://jobright.ai/jobs/info/6b1ff43b5db7d5b781939e2a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 14 |
 | **[Savannah River Nuclear Solutions](http://www.savannahrivernuclearsolutions.com)** | **[Summer Intern - Multimedia Specialist](https://jobright.ai/jobs/info/6b1fec6aa3e8a71b2c7ddd47?utm_campaign=1053&utm_source=git)** | Aiken, SC, United States | On Site | Dec 14 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Events & Exhibitions (Production)](https://jobright.ai/jobs/info/6b1f9673e336e7f922a2a076?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[Wilderness Resort in Wisconsin Dells](https://www.wildernessresort.com)** | **[Golf Operations Internship Summer 2027](https://jobright.ai/jobs/info/6b1f9c51e336e7f922a2a0be?utm_campaign=1053&utm_source=git)** | Wisconsin Dells, WI, United States | On Site | Dec 13 |
 | **[Marin Theatre](https://www.marintheatre.org)** | **[Arts Leadership Training Program Intern](https://jobright.ai/jobs/info/6b1f82bf0f54700d3388bf82?utm_campaign=1053&utm_source=git)** | Mill Valley, CA, United States | On Site | Dec 13 |
 | **[Trenton Ironhawks](www.trentonironhawks.com)** | **[Videography Internship](https://jobright.ai/jobs/info/6b1f810e22255db1d5b2881e?utm_campaign=1053&utm_source=git)** | Trenton, NJ, United States | On Site | Dec 13 |
-| **[Life Time Inc.](https://www.lifetime.life/)** | **[Editorial Content Strategy Intern](https://jobright.ai/jobs/info/6b200850b85f755e2216c9e9?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 13 |
 | **[Hasana, Inc.](https://shophasana.co.uk)** | **[Fashion Stylist Intern/Volunteer](https://jobright.ai/jobs/info/6b1ead84be37db81c2bcb404?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
 | **[New York Post](http://nypost.com/)** | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 12 |
@@ -75,21 +76,20 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 12 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, Theater](https://jobright.ai/jobs/info/6b1d3f3b959ce4f699bfd383?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1d32d690b92e4d0cd59358?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d4be37db81c2bc9e10?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d32d890b92e4d0cd5935a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Social /Shark Content Studio Spring 2027 (January to June 2027)](https://jobright.ai/jobs/info/6b1c3779f37a0e9d31bf6705?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 12 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[NKSFB](https://dwabiz.com)** | **[Music Royalty - Intern](https://jobright.ai/jobs/info/6b1c8704be37db81c2bc8885?utm_campaign=1053&utm_source=git)** | Encino, California, United States | On Site | Dec 11 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1cec7cf37a0e9d31bf8e4e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 11 |
-| **[Wildlife Conservation Society](http://www.wcs.org/)** | **[Video Collection Cataloging Intern](https://jobright.ai/jobs/info/6b1c8df790b92e4d0cd57efd?utm_campaign=1053&utm_source=git)** | Bronx Zoo, New York, United States | On Site | Dec 11 |
 | **[D.C. United](http://dcunited.com)** | **[Match Presentation Internship - Spring 2027](https://jobright.ai/jobs/info/6b1c81164818b9566e31a5e8?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[The University of New Mexico Health Sciences Center](https://hsc.unm.edu/)** | **[Communication Intern](https://jobright.ai/jobs/info/6b1c748975a7562d0085cf97?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 11 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 11 |
