@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Gift](https://www.shine.gift)** | **[Music Coordination and Outreach Intern](https://jobright.ai/jobs/info/6b2072b94ae9a950287bd79a?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 14 |
 | **[The Post and Courier](http://www.postandcourier.com/)** | **[Publishing and Promotions Intern](https://jobright.ai/jobs/info/6b204739999440b862fdb88f?utm_campaign=1053&utm_source=git)** | Charleston, SC, United States | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[2027 Summer Internship: Guest Experience Intern](https://jobright.ai/jobs/info/6b2056128c0267a494463d74?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
 | **[Chautauqua Institution](https://www.chq.org)** | **[Internship - Multimedia Journalist (The Chautauquan Daily)/Seasonal Employment](https://jobright.ai/jobs/info/6b20534cb85f755e2216e2e2?utm_campaign=1053&utm_source=git)** | Chautauqua, New York, United States | On Site | Dec 14 |
@@ -91,9 +90,9 @@ For a complete list, click the following sortable link below:
 | **[SharkNinja](http://www.sharkninja.com)** | **[Social /Shark Content Studio Spring 2027 (January to June 2027)](https://jobright.ai/jobs/info/6b1c3779f37a0e9d31bf6705?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 12 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
@@ -119,7 +118,6 @@ For a complete list, click the following sortable link below:
 | **[Encyclopaedia Britannica, Inc.](http://www.britannica.com/)** | **[Copy Editing Intern: Summer 2027](https://jobright.ai/jobs/info/6b1a0a2b35e133e07b9c045d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 10 |
 | **[Trenton Ironhawks](www.trentonironhawks.com)** | **[Game Day Fan Experience Intern](https://jobright.ai/jobs/info/6b1ae98a8bc4b81ca059d806?utm_campaign=1053&utm_source=git)** | Trenton, NJ, United States | On Site | Dec 10 |
 | **[Sony Electronics](http://www.sony.com)** | **[Intern, Film & TV Sync](https://jobright.ai/jobs/info/6afe09de758942b6422b6bae?utm_campaign=1053&utm_source=git)** | Hollywood, California, United States | On Site | Dec 10 |
-| **[Lumerse Studio](https://lumerse.studio)** | **[Film, Digital Media & Spatial Capture Intern](https://jobright.ai/jobs/info/6b1ad1fb49662caa721adb59?utm_campaign=1053&utm_source=git)** | Albuquerque, NM, United States | Hybrid | Dec 10 |
 | **[KING Hoops](http://www.kinghoops.org)** | **[Sports Media & Videography Intern](https://jobright.ai/jobs/info/6b1ad10ce958dcd034884f11?utm_campaign=1053&utm_source=git)** | New York City metropolitan area, United States | On Site | Dec 10 |
 | **[Unrivaled Sports](https://www.unrivaledsports.com)** | **[Events and Experiences Internship](https://jobright.ai/jobs/info/6af590bc79862a378dcec808?utm_campaign=1053&utm_source=git)** | Oneonta, NY, United States | On Site | Dec 10 |
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
@@ -157,4 +155,6 @@ For a complete list, click the following sortable link below:
 | **[Hut 8](https://hut8.com)** | **[Videographer & Editor, Intern](https://jobright.ai/jobs/info/6b186409a54f2b9c74e66ecb?utm_campaign=1053&utm_source=git)** | Miami, FL, United States | On Site | Dec 08 |
 | **[Klick](https://www.klick.com)** | **[Associate Video Editor, Summer 2027](https://jobright.ai/jobs/info/6b1858b2a54f2b9c74e66884?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
 | **[Bismarck Larks Baseball Club](https://linktr.ee/bismarcklarks)** | **[Summer 2027 - Entertainment and Community Engagement Intern (Free Housing)](https://jobright.ai/jobs/info/6b183ec9a54f2b9c74e654dd?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
+| ↳ | **[Summer 2027 - Broadcast Camera Director & Video Creation Intern (Free Housing)](https://jobright.ai/jobs/info/6b18305ea9b2dca430af0027?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
+| **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af7ec3134e2d29dcb7525bf?utm_campaign=1053&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
