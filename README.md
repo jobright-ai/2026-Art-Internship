@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TriCoast Worldwide](http://www.tricoastworldwide.com)** | **[Post Production Internship](https://jobright.ai/jobs/info/6b20a25d4ae9a950287be3ba?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 14 |
 | **[The Post and Courier](http://www.postandcourier.com/)** | **[Publishing and Promotions Intern](https://jobright.ai/jobs/info/6b204739999440b862fdb88f?utm_campaign=1053&utm_source=git)** | Charleston, SC, United States | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[2027 Summer Internship: Guest Experience Intern](https://jobright.ai/jobs/info/6b2056128c0267a494463d74?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
 | **[Chautauqua Institution](https://www.chq.org)** | **[Internship - Multimedia Journalist (The Chautauquan Daily)/Seasonal Employment](https://jobright.ai/jobs/info/6b20534cb85f755e2216e2e2?utm_campaign=1053&utm_source=git)** | Chautauqua, New York, United States | On Site | Dec 14 |
@@ -123,8 +124,8 @@ For a complete list, click the following sortable link below:
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Dec 10 |
 | **[Trimble Inc.](https://www.trimble.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b10940a6429fb42eecf9dc1?utm_campaign=1053&utm_source=git)** | Dayton, OH, United States | On Site | Dec 10 |
 | **[Henry Luce Foundation Inc](https://www.hluce.org/)** | **[Intern - American Art Winter, 2027](https://jobright.ai/jobs/info/6b1a6c938a4d453428afbedc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| ↳ | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Curatorial – Biennial 2028 Internship](https://jobright.ai/jobs/info/6b1a1cc3cb7d2a9b3f64d937?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
+| ↳ | **[[Summer 2027] Digital Content Internship](https://jobright.ai/jobs/info/6b1a0a97a6d9897b41ee96a5?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | ↳ | **[[Summer 2027] Exhibitions and Collection Management Intern](https://jobright.ai/jobs/info/6b1a205b82dc2339512e36bb?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[OH LA LA CHERI A brand of Ascension Lingerie LLC](https://ohlalacheri.com)** | **[Intern – Fashion Apparel Production](https://jobright.ai/jobs/info/6b1a28b2acbb325ef720804c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Undergraduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b1a278647779124769ade62?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Klick](https://www.klick.com)** | **[Associate Video Editor, Summer 2027](https://jobright.ai/jobs/info/6b1858b2a54f2b9c74e66884?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 08 |
 | **[Bismarck Larks Baseball Club](https://linktr.ee/bismarcklarks)** | **[Summer 2027 - Entertainment and Community Engagement Intern (Free Housing)](https://jobright.ai/jobs/info/6b183ec9a54f2b9c74e654dd?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
 | ↳ | **[Summer 2027 - Broadcast Camera Director & Video Creation Intern (Free Housing)](https://jobright.ai/jobs/info/6b18305ea9b2dca430af0027?utm_campaign=1053&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
-| **[Boehringer Ingelheim](https://www.boehringer-ingelheim.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6af7ec3134e2d29dcb7525bf?utm_campaign=1053&utm_source=git)** | Ridgefield, CT, United States | Hybrid | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
