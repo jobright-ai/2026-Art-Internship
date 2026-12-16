@@ -70,6 +70,7 @@ For a complete list, click the following sortable link below:
 | **[Americans for Immigrant Justice](https://aijustice.org/)** | **[Narrative Initiatives Intern (Volunteer Unpaid Internship)](https://jobright.ai/jobs/info/6b21c0af1622c669628fe0a2?utm_campaign=1053&utm_source=git)** | Miami–Fort Lauderdale Area, United States | Remote | Dec 15 |
 | **[Lifeway Christian Resources](https://wordsearchbible.lifeway.com/)** | **[Summer Internship /Editor - Magazine & Devotionals](https://jobright.ai/jobs/info/6b04ab3f7fd2e33bde096489?utm_campaign=1053&utm_source=git)** | Contiguous United States | Remote | Dec 15 |
 | **[Community Impact](https://communityimpact.com)** | **[Digital Intern](https://jobright.ai/jobs/info/6b207348999440b862fdc7c9?utm_campaign=1053&utm_source=git)** | Pflugerville, TX, United States | On Site | Dec 15 |
+| **[York Revolution](http://yorkrevolution.com)** | **[2027 Undergraduate Intern - York Revolution](https://jobright.ai/jobs/info/6b22939393b485be5433efbd?utm_campaign=1053&utm_source=git)** | York, Pennsylvania, United States | On Site | Dec 14 |
 | **[Pacers Sports & Entertainment](http://www.pacers.com)** | **[Digital Video Intern - Spring 2027](https://jobright.ai/jobs/info/6b222f8519685f257d0ad0cd?utm_campaign=1053&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 14 |
 | **[New York Post](http://nypost.com/)** | **[Page Six Video Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b13188c64a918e3999f8202?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
 | **[Deseret News](http://www.deseretnews.com/)** | **[Church News Writer - Fall 2026 Internship](https://jobright.ai/jobs/info/6b21b7def16ddea9fb4c1f9a?utm_campaign=1053&utm_source=git)** | Salt Lake City, UT, United States | On Site | Dec 14 |
@@ -97,14 +98,14 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 12 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, Theater](https://jobright.ai/jobs/info/6b1d3f3b959ce4f699bfd383?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1d32d690b92e4d0cd59358?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d4be37db81c2bc9e10?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d32d890b92e4d0cd5935a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
@@ -141,6 +142,4 @@ For a complete list, click the following sortable link below:
 | **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Undergraduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b1a278647779124769ade62?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
 | **[Quicken Loans](http://www.quickenloans.com/)** | **[Post-Production Intern - Summer 2027](https://jobright.ai/jobs/info/6b1b064c1cfd1407e7fdfca4?utm_campaign=1053&utm_source=git)** | Detroit, MI, United States | On Site | Dec 09 |
 | **[Dana-co LLC](https://www.dana-co.com)** | **[Intern – Fashion Apparel Production](https://jobright.ai/jobs/info/6b1a19e318e1c1bd2ce4b34a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 09 |
-| **[HYBE AMERICAS](https://hybecorp.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b1a0d4b6b16408675914235?utm_campaign=1053&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 09 |
-| **[National Football League (NFL)](http://www.nfl.com)** | **[2027 Graduate Summer Intern (NJ) - NFL Films](https://jobright.ai/jobs/info/6b19fead5365b0e8b5b44029?utm_campaign=1053&utm_source=git)** | Mount Laurel, NJ, United States | On Site | Dec 09 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
