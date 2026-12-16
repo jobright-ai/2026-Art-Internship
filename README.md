@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[The Economic Club of Washington, D.C.](https://www.economicclub.org)** | **[Intern, Events (Part-time)](https://jobright.ai/jobs/info/6b23016993b485be54343abc?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 16 |
+| **[Wellmark Blue Cross and Blue Shield](https://www.wellmark.com/)** | **[Event Planner Internship (Spring and Summer 2027)](https://jobright.ai/jobs/info/6b22fb70714c4b0694cf0f54?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | Hybrid | Dec 16 |
 | **[Grand Rapids Community College](http://www.grcc.edu/)** | **[Media Production Intern](https://jobright.ai/jobs/info/6b22ef46714c4b0694cf05ca?utm_campaign=1053&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 16 |
 | **[New York Moves Magazine](https://newyorkmoves.com)** | **[Student Internship in Editorial, Media, and Publishing](https://jobright.ai/jobs/info/6b22ee87714c4b0694cf0583?utm_campaign=1053&utm_source=git)** | New York City metropolitan area, United States | Hybrid | Dec 16 |
 | **[Lorain County Community College](http://www.lorainccc.edu/)** | **[Part Time Intern - College Mascot](https://jobright.ai/jobs/info/6b22cb3c1088b4cc18e43883?utm_campaign=1053&utm_source=git)** | Elyria, OH, United States | On Site | Dec 16 |
@@ -108,9 +110,9 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d32d890b92e4d0cd5935a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
