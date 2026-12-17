@@ -64,8 +64,8 @@ For a complete list, click the following sortable link below:
 | **[Formlabs](http://www.formlabs.com)** | **[Video Content Creator Intern (Summer 2027)](https://jobright.ai/jobs/info/6afe22638cffea7c97c906e2?utm_campaign=1053&utm_source=git)** | Somerville, MA, United States | On Site | Dec 16 |
 | **[Her Campus Media](http://www.hercampusmedia.com)** | **[Multimedia Producer Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b23572f426e365208320967?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | **[Drizz](https://drizzdrops.com/)** | **[Head of Content (Internship)](https://jobright.ai/jobs/info/6b23534593b485be5434600e?utm_campaign=1053&utm_source=git)** | Dallas, Texas, United States | On Site | Dec 16 |
-| **[Her Campus Media](http://www.hercampusmedia.com)** | **[Editorial Intern, Spoon University - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd2665b591caac4163c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
-| ↳ | **[News & Politics Editorial Intern, Her Campus - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd21088b4cc18e4891c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
+| **[Her Campus Media](http://www.hercampusmedia.com)** | **[News & Politics Editorial Intern, Her Campus - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd21088b4cc18e4891c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
+| ↳ | **[Editorial Intern, Spoon University - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd2665b591caac4163c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | ↳ | **[Her Campus Wellness Editorial Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd1665b591caac4163b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Public Space Management & Special Events](https://jobright.ai/jobs/info/6b22ef45665b591caac3e67b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 16 |
@@ -117,14 +117,14 @@ For a complete list, click the following sortable link below:
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 12 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, Theater](https://jobright.ai/jobs/info/6b1d3f3b959ce4f699bfd383?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1d32d690b92e4d0cd59358?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d4be37db81c2bc9e10?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d32d88765b02ed79b9150?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d32d890b92e4d0cd5935a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Country Music](https://jobright.ai/jobs/info/6b1cec7c49b4975ff6be03ae?utm_campaign=1053&utm_source=git)** | Nashville, TN, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
-| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1d25edbe37db81c2bc9d4f?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7e8765b02ed79b8bfb?utm_campaign=1053&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Contemporary Music](https://jobright.ai/jobs/info/6b1cec7ec556152b4092383e?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
+| ↳ | **[Intern, Comedy](https://jobright.ai/jobs/info/6b1d298e2e69ff207dfbd562?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | ↳ | **[Intern, Theater](https://jobright.ai/jobs/info/6b1cec7c5ce7b69084d9f4a3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[Kentucky Farm Bureau Insurance](http://kyfb.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b187f4da54f2b9c74e68005?utm_campaign=1053&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 | **[Crum & Forster](https://www.cfins.com/)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b1c86d4c556152b4092285a?utm_campaign=1053&utm_source=git)** | Morristown, NJ, United States | Remote | Dec 11 |
