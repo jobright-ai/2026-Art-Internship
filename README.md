@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[WME](https://www.wmeagency.com)** | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b262279095adb918528933f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Live Programming & Entertainment Intern](https://jobright.ai/jobs/info/6b25d2d214df4cb6e63c785d?utm_campaign=1053&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | ↳ | **[Live Programming & Entertainment Intern](https://jobright.ai/jobs/info/6b25d2c26b78cb63837083f3?utm_campaign=1053&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | ↳ | **[Video Intern](https://jobright.ai/jobs/info/6b25d2b914df4cb6e63c7853?utm_campaign=1053&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
@@ -105,8 +106,8 @@ For a complete list, click the following sortable link below:
 | **[Formlabs](http://www.formlabs.com)** | **[Video Content Creator Intern (Summer 2027)](https://jobright.ai/jobs/info/6afe22638cffea7c97c906e2?utm_campaign=1053&utm_source=git)** | Somerville, MA, United States | On Site | Dec 16 |
 | **[Her Campus Media](http://www.hercampusmedia.com)** | **[Multimedia Producer Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b23572f426e365208320967?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | **[Drizz](https://drizzdrops.com/)** | **[Head of Content (Internship)](https://jobright.ai/jobs/info/6b23534593b485be5434600e?utm_campaign=1053&utm_source=git)** | Dallas, Texas, United States | On Site | Dec 16 |
-| **[Her Campus Media](http://www.hercampusmedia.com)** | **[Editorial Intern, Spoon University - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd2665b591caac4163c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
-| ↳ | **[News & Politics Editorial Intern, Her Campus - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd21088b4cc18e4891c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
+| **[Her Campus Media](http://www.hercampusmedia.com)** | **[News & Politics Editorial Intern, Her Campus - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd21088b4cc18e4891c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
+| ↳ | **[Editorial Intern, Spoon University - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd2665b591caac4163c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | ↳ | **[Her Campus Wellness Editorial Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd1665b591caac4163b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Public Space Management & Special Events](https://jobright.ai/jobs/info/6b22ef45665b591caac3e67b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 16 |
@@ -150,5 +151,4 @@ For a complete list, click the following sortable link below:
 | **[Trenton Ironhawks](www.trentonironhawks.com)** | **[Videography Internship](https://jobright.ai/jobs/info/6b1f810e22255db1d5b2881e?utm_campaign=1053&utm_source=git)** | Trenton, NJ, United States | On Site | Dec 13 |
 | **[Argonne National Laboratory](http://www.anl.gov/)** | **[Field-Based Social Storyteller Intern](https://jobright.ai/jobs/info/6b2028095db7d5b78193ac7a?utm_campaign=1053&utm_source=git)** | Lemont, IL, United States | On Site | Dec 13 |
 | **[Hasana, Inc.](https://shophasana.co.uk)** | **[Fashion Stylist Intern/Volunteer](https://jobright.ai/jobs/info/6b1ead84be37db81c2bcb404?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
-| **[DRB Homes](http://www.drbhomes.com/)** | **[Production Intern (2573)](https://jobright.ai/jobs/info/6ae35990d45dc30fb7d28a6f?utm_campaign=1053&utm_source=git)** | Franklin, Tennessee, United States | On Site | Dec 12 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
