@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Intern – UGC Creator, Remote](https://jobright.ai/jobs/info/6b29fa44095adb9185295570?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 21 |
 | **[Kissed by BO](www.hausofbo.com)** | **[Fashion Intern](https://jobright.ai/jobs/info/6b29dbe5095adb9185294ddf?utm_campaign=1053&utm_source=git)** | Akron, OH, United States | Hybrid | Dec 21 |
 | **[Elite Podcast Studio](ElitePodcastStudio.com)** | **[On-Camera Content Creator Intern (Paid, Part-Time Internship)](https://jobright.ai/jobs/info/6b29dabf8c05d77f41274cf1?utm_campaign=1053&utm_source=git)** | Odessa, FL, United States | On Site | Dec 21 |
 | **[Quicken Loans](http://www.quickenloans.com/)** | **[Event Production Intern - Summer 2027](https://jobright.ai/jobs/info/6b29b208b389ac6326acfc25?utm_campaign=1053&utm_source=git)** | Detroit, MI, United States | On Site | Dec 21 |
@@ -94,8 +95,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Scripted TV](https://jobright.ai/jobs/info/6b2648f78c05d77f41269601?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2648f014df4cb6e63c8e02?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Scripted TV](https://jobright.ai/jobs/info/6b266055b389ac6326ac55ad?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d514df4cb6e63c9329?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d6b389ac6326ac57be?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d514df4cb6e63c9329?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b265f1d8c05d77f412698a8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b265f1f14df4cb6e63c90ae?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b12d1355be91c60e8da2650?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
@@ -107,10 +108,10 @@ For a complete list, click the following sortable link below:
 | **[Music@Menlo](https://musicatmenlo.org)** | **[Artist Liaison Intern](https://jobright.ai/jobs/info/6b25ca6314df4cb6e63c754e?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b267c9d8adab3bec560e0e3?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b267c9ab389ac6326ac58ac?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Production](https://jobright.ai/jobs/info/6b2677e714df4cb6e63c932b?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b267c998c05d77f41269c5d?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2692cd6b78cb638370a0fd?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2692c78adab3bec560e2e6?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Production](https://jobright.ai/jobs/info/6b2677e714df4cb6e63c932b?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2692c78adab3bec560e2e6?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2692cd6b78cb638370a0fd?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Production](https://jobright.ai/jobs/info/6b2692cd095adb9185289fc8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | **[Menlo School](https://www.menloschool.org/)** | **[Audiovisual Intern](https://jobright.ai/jobs/info/6b25c8b56b78cb6383708044?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | ↳ | **[Artist Liaison Intern](https://jobright.ai/jobs/info/6b25c8a014df4cb6e63c74ed?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
@@ -149,12 +150,11 @@ For a complete list, click the following sortable link below:
 | **[Acadium](http://www.acadium.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b23b1f24f423626a864a00b?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 17 |
 | **[U.S. Venture, Inc.](http://www.usventure.com)** | **[U.S. Venture Open Intern](https://jobright.ai/jobs/info/6b244270e1324869ae9fe64a?utm_campaign=1053&utm_source=git)** | Appleton, WI 54911, United States | On Site | Dec 16 |
 | **[The Dallas Morning News](http://www.dallasnews.com)** | **[Audience Team Intern - Summer 2027](https://jobright.ai/jobs/info/6b243b46155d4348d2e2d320?utm_campaign=1053&utm_source=git)** | Dallas, TX, United States | On Site | Dec 16 |
-| **[Lee Enterprises](https://www.lee.net)** | **[Data Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobright.ai/jobs/info/6b24442de1324869ae9fe743?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 16 |
-| ↳ | **[Visual Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobright.ai/jobs/info/6b244438e1324869ae9fe754?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 16 |
+| **[Lee Enterprises](https://www.lee.net)** | **[Visual Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobright.ai/jobs/info/6b244438e1324869ae9fe754?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 16 |
+| ↳ | **[Data Journalist-Summer Internship, St. Louis Post-Dispatch](https://jobright.ai/jobs/info/6b24442de1324869ae9fe743?utm_campaign=1053&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 16 |
 | **[Formlabs](http://www.formlabs.com)** | **[Video Content Creator Intern (Summer 2027)](https://jobright.ai/jobs/info/6afe22638cffea7c97c906e2?utm_campaign=1053&utm_source=git)** | Somerville, MA, United States | On Site | Dec 16 |
 | **[Her Campus Media](http://www.hercampusmedia.com)** | **[Multimedia Producer Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b23572f426e365208320967?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | ↳ | **[Editorial Intern, Spoon University - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd2665b591caac4163c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | ↳ | **[News & Politics Editorial Intern, Her Campus - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd21088b4cc18e4891c?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
 | ↳ | **[Her Campus Wellness Editorial Intern - Spring & Summer 2027](https://jobright.ai/jobs/info/6b234fd1665b591caac4163b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 16 |
-| **[The Port Authority of New York & New Jersey](https://www.jointheportauthority.com)** | **[Summer Intern, Public Space Management & Special Events](https://jobright.ai/jobs/info/6b22ef45665b591caac3e67b?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
