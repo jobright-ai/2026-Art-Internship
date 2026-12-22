@@ -57,9 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Hut 8](https://hut8.com)** | **[Videographer & Editor, Intern](https://jobright.ai/jobs/info/6b186409a54f2b9c74e66ecb?utm_campaign=1053&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
+| **[Center for Public Partnerships & Research](https://cppr.ku.edu/)** | **[Graduate Assistant Hourly - Public Practice Intern](https://jobright.ai/jobs/info/6b2ae3b50ca95bbbff87e504?utm_campaign=1053&utm_source=git)** | Topeka metropolitan area, United States | On Site | Dec 22 |
+| **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Video Documentation Intern](https://jobright.ai/jobs/info/6b2ae3a182ee6486b0b542c6?utm_campaign=1053&utm_source=git)** | Becket, Massachusetts, United States | Remote | Dec 22 |
+| **[POOLHOUSE](https://www.poolhouse.co)** | **[Intern, Video Editor](https://jobright.ai/jobs/info/6b2ae6d60f76006e96e0d9d1?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 22 |
 | **[John Michael Kohler Arts Center](https://jmkac.org)** | **[Hospitality and Special Events Intern](https://jobright.ai/jobs/info/6b2adb98fa9450e2fd07c81b?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 22 |
 | ↳ | **[Performing Arts Intern](https://jobright.ai/jobs/info/6b2ad0b890afa188b0bce57d?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 22 |
-| **[Paradowski Creative](https://paradowski.com)** | **[2027 Summer Intern](https://jobright.ai/jobs/info/6b2ac0f20f76006e96e0c480?utm_campaign=1053&utm_source=git)** | Greater St. Louis | On Site | Dec 22 |
 | **[Sixthman](http://sixthman.net)** | **[Events & Community Experience Internship- Spring 2027](https://jobright.ai/jobs/info/6b2aaa140f76006e96e0badb?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 22 |
 | **[West Shore Home](http://westshorehome.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b0df357f91499900ee5b133?utm_campaign=1053&utm_source=git)** | Mechanicsburg, PA, United States | On Site | Dec 22 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Booking Intern](https://jobright.ai/jobs/info/6b0dbca62899ca3847389a64?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 22 |
@@ -70,6 +73,7 @@ For a complete list, click the following sortable link below:
 | **[Kissed by BO](www.hausofbo.com)** | **[Fashion Intern](https://jobright.ai/jobs/info/6b29dbe5095adb9185294ddf?utm_campaign=1053&utm_source=git)** | Akron, OH, United States | Hybrid | Dec 21 |
 | **[Elite Podcast Studio](ElitePodcastStudio.com)** | **[On-Camera Content Creator Intern (Paid, Part-Time Internship)](https://jobright.ai/jobs/info/6b29dabf8c05d77f41274cf1?utm_campaign=1053&utm_source=git)** | Odessa, FL, United States | On Site | Dec 21 |
 | **[Quicken Loans](http://www.quickenloans.com/)** | **[Event Production Intern - Summer 2027](https://jobright.ai/jobs/info/6b29b208b389ac6326acfc25?utm_campaign=1053&utm_source=git)** | Detroit, MI, United States | On Site | Dec 21 |
+| **[Ascension](https://www.ascensionpress.com)** | **[YouTube Production Intern, Media Team](https://jobright.ai/jobs/info/6b2aea49fa9450e2fd07d114?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 21 |
 | **[Sparks Village Academy](sparksvillage.com)** | **[Content Creator (Unpaid Internship)](https://jobright.ai/jobs/info/6b29b92614df4cb6e63d3d12?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 21 |
 | **[MotivatedSellers.com](https://motivatedsellers.com)** | **[Video Content Creator Intern](https://jobright.ai/jobs/info/6b29b5d88c05d77f4127411c?utm_campaign=1053&utm_source=git)** | Miami, FL, United States | On Site | Dec 21 |
 | **[Jenny Yoo Collection](https://www.jennyyoo.com)** | **[Spring 2027 Fabric Intern](https://jobright.ai/jobs/info/6b21cdeb7f1a1669054d37f9?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
@@ -114,12 +118,12 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Video Intern](https://jobright.ai/jobs/info/6b25d2b914df4cb6e63c7853?utm_campaign=1053&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Music@Menlo](https://musicatmenlo.org)** | **[Artist Liaison Intern](https://jobright.ai/jobs/info/6b25ca6314df4cb6e63c754e?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b267c9d8adab3bec560e0e3?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b267c998c05d77f41269c5d?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b267c9ab389ac6326ac58ac?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Production](https://jobright.ai/jobs/info/6b2677e714df4cb6e63c932b?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2692cd6b78cb638370a0fd?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b267c998c05d77f41269c5d?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| **[IMG ARENA](https://www.imgarena.com/about/)** | **[Intern, Production](https://jobright.ai/jobs/info/6b2692cd095adb9185289fc8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2692c78adab3bec560e2e6?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
-| ↳ | **[Intern, Production](https://jobright.ai/jobs/info/6b2692cd095adb9185289fc8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
+| ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2692cd6b78cb638370a0fd?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 18 |
 | **[Menlo School](https://www.menloschool.org/)** | **[Audiovisual Intern](https://jobright.ai/jobs/info/6b25c8b56b78cb6383708044?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | ↳ | **[Artist Liaison Intern](https://jobright.ai/jobs/info/6b25c8a014df4cb6e63c74ed?utm_campaign=1053&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | **[Bellevue University](http://www.bellevue.edu)** | **[Community Events Intern (Part-Time)](https://jobright.ai/jobs/info/6b25c62e095adb9185287e18?utm_campaign=1053&utm_source=git)** | Bellevue, NE, United States | On Site | Dec 18 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[U.S. AutoForce](https://www.usautoforce.com)** | **[U.S. Venture Open Intern](https://jobright.ai/jobs/info/6b2436ca4f423626a864d5c6?utm_campaign=1053&utm_source=git)** | Appleton, WI, United States | On Site | Dec 17 |
 | **[Wichita Wind Surge](http://www.windsurge.com)** | **[Video Production Intern](https://jobright.ai/jobs/info/6b2424cee1324869ae9fd5a4?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 17 |
 | **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Editorial Content (Summer 2027) (33329)](https://jobright.ai/jobs/info/6b24126ad32cd76f641e5b41?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | On Site | Dec 17 |
-| **[Wpromote](http://www.wpromote.com)** | **[Experiential Production Intern](https://jobright.ai/jobs/info/6b240919d32cd76f641e5260?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Hybrid | Dec 17 |
-| **[Acadium](http://www.acadium.com)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b23b1f24f423626a864a00b?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 17 |
-| **[U.S. Venture, Inc.](http://www.usventure.com)** | **[U.S. Venture Open Intern](https://jobright.ai/jobs/info/6b244270e1324869ae9fe64a?utm_campaign=1053&utm_source=git)** | Appleton, WI 54911, United States | On Site | Dec 16 |
-| **[The Dallas Morning News](http://www.dallasnews.com)** | **[Audience Team Intern - Summer 2027](https://jobright.ai/jobs/info/6b243b46155d4348d2e2d320?utm_campaign=1053&utm_source=git)** | Dallas, TX, United States | On Site | Dec 16 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
