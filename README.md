@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
+| **[Children's Hospital Colorado](https://www.childrenscolorado.org)** | **[Video Producer Intern](https://jobright.ai/jobs/info/6b2eaed7241a73c892d436db?utm_campaign=1053&utm_source=git)** | Aurora, CO, United States | Hybrid | Dec 25 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Intern/News](https://jobright.ai/jobs/info/6a52fd288ef95364ead909bd?utm_campaign=1053&utm_source=git)** | Panama City, FL, United States | On Site | Dec 25 |
 | ↳ | **[Digital Content Intern, Unpaid](https://jobright.ai/jobs/info/6aba9ed7ad8589219ef7e4ef?utm_campaign=1053&utm_source=git)** | Shreveport, Louisiana, United States | On Site | Dec 25 |
 | **[City of New York](http://www1.nyc.gov)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e6711253dbcd7bb021631?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
@@ -89,8 +91,8 @@ For a complete list, click the following sortable link below:
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
 | **[Des Moines Performing Arts](https://desmoinesperformingarts.org/)** | **[Broadway Theater Camp - Internship (10-day opportunity, Summer 2027)](https://jobright.ai/jobs/info/6b2b0dc72c400b47be4a522f?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 22 |
-| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
-| ↳ | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| ↳ | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
 | **[Thomas Jefferson Foundation](https://www.monticello.org)** | **[Special Events Intern (Part-Time)](https://jobright.ai/jobs/info/6b2afe20fa9450e2fd07dc66?utm_campaign=1053&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 22 |
 | **[Mt. Lebanon Municipality](https://www.mtlebanon.org/)** | **[Mt. Lebanon Magazine & Public Information Office - Video Internship](https://jobright.ai/jobs/info/6b2afcef82ee6486b0b5518d?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 22 |
 | **[CYLNDR Studios](www.cylndr.com)** | **[CYLNDR Studios Internship - Jr. Content Creator](https://jobright.ai/jobs/info/6b2afa1182ee6486b0b54fa2?utm_campaign=1053&utm_source=git)** | Durham, NC, United States | Hybrid | Dec 22 |
@@ -138,11 +140,11 @@ For a complete list, click the following sortable link below:
 | **[Higginbotham](https://www.higginbotham.com)** | **[Higginbotham 2027 Summer Internship - Corporate Marketing & Communications Video Editor Intern](https://jobright.ai/jobs/info/6a96d895f5337b2cf731e252?utm_campaign=1053&utm_source=git)** | Fort Worth, TX, United States | On Site | Dec 19 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b267cba095adb9185289dc7?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b267b928c05d77f41269bf7?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2648f014df4cb6e63c8e02?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Scripted TV](https://jobright.ai/jobs/info/6b2648f78c05d77f41269601?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b2648f014df4cb6e63c8e02?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Scripted TV](https://jobright.ai/jobs/info/6b266055b389ac6326ac55ad?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d6b389ac6326ac57be?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d514df4cb6e63c9329?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b2677d6b389ac6326ac57be?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b265f1d8c05d77f412698a8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b265f1f14df4cb6e63c90ae?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b12d1355be91c60e8da2650?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
