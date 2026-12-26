@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Activision](https://www.activision.com/)** | **[Activision 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6aa1f9badbc0e60e37e148ba?utm_campaign=1053&utm_source=git)** | Playa Vista, CA, United States | On Site | Dec 26 |
+| **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 26 |
 | **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
 | **[Children's Hospital Colorado](https://www.childrenscolorado.org)** | **[Video Producer Intern](https://jobright.ai/jobs/info/6b2eaed7241a73c892d436db?utm_campaign=1053&utm_source=git)** | Aurora, CO, United States | Hybrid | Dec 25 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Intern/News](https://jobright.ai/jobs/info/6a52fd288ef95364ead909bd?utm_campaign=1053&utm_source=git)** | Panama City, FL, United States | On Site | Dec 25 |
@@ -85,7 +87,7 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
