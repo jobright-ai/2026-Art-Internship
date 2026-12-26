@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 26 |
 | **[Activision](https://www.activision.com/)** | **[Activision 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6aa1f9badbc0e60e37e148ba?utm_campaign=1053&utm_source=git)** | Playa Vista, CA, United States | On Site | Dec 26 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 26 |
 | **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
@@ -92,8 +93,8 @@ For a complete list, click the following sortable link below:
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
 | **[Des Moines Performing Arts](https://desmoinesperformingarts.org/)** | **[Broadway Theater Camp - Internship (10-day opportunity, Summer 2027)](https://jobright.ai/jobs/info/6b2b0dc72c400b47be4a522f?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 22 |
-| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
-| ↳ | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| ↳ | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
 | **[Thomas Jefferson Foundation](https://www.monticello.org)** | **[Special Events Intern (Part-Time)](https://jobright.ai/jobs/info/6b2afe20fa9450e2fd07dc66?utm_campaign=1053&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 22 |
 | **[Mt. Lebanon Municipality](https://www.mtlebanon.org/)** | **[Mt. Lebanon Magazine & Public Information Office - Video Internship](https://jobright.ai/jobs/info/6b2afcef82ee6486b0b5518d?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 22 |
 | **[CYLNDR Studios](www.cylndr.com)** | **[CYLNDR Studios Internship - Jr. Content Creator](https://jobright.ai/jobs/info/6b2afa1182ee6486b0b54fa2?utm_campaign=1053&utm_source=git)** | Durham, NC, United States | Hybrid | Dec 22 |
