@@ -58,7 +58,6 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 26 |
-| **[Activision](https://www.activision.com/)** | **[Activision 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6aa1f9badbc0e60e37e148ba?utm_campaign=1053&utm_source=git)** | Playa Vista, CA, United States | On Site | Dec 26 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 26 |
 | **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
 | **[Children's Hospital Colorado](https://www.childrenscolorado.org)** | **[Video Producer Intern](https://jobright.ai/jobs/info/6b2eaed7241a73c892d436db?utm_campaign=1053&utm_source=git)** | Aurora, CO, United States | Hybrid | Dec 25 |
@@ -83,8 +82,8 @@ For a complete list, click the following sortable link below:
 | **[Riddell](http://www.riddell.com/)** | **[Intern - MarCom (Generalist)](https://jobright.ai/jobs/info/6b2c0df9c59bb841665fb07e?utm_campaign=1053&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 23 |
 | **[Detroit Lions](http://www.detroitlions.com)** | **[Summer Video Intern](https://jobright.ai/jobs/info/6b2c0d433e6a59afa76cb0a9?utm_campaign=1053&utm_source=git)** | Allen Park, MI, United States | On Site | Dec 23 |
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Events Internship](https://jobright.ai/jobs/info/6b2bee463e6a59afa76ca0bc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
-| ↳ | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
+| ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -136,5 +135,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Entertainment Journalist (Internship)](https://jobright.ai/jobs/info/6b27dbcfb389ac6326ac830b?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 20 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Brand and Creative Studio Editor Intern](https://jobright.ai/jobs/info/6b2729116b78cb638370b482?utm_campaign=1053&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 19 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - Animation](https://jobright.ai/jobs/info/6b06150f0e7eacd1ea645e54?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 19 |
-| **[Houston Chronicle](http://www.houstonchronicle.com/)** | **[Audience Intern - Summer 2027](https://jobright.ai/jobs/info/6aeca652465e3d23713802c0?utm_campaign=1053&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
