@@ -70,7 +70,6 @@ For a complete list, click the following sortable link below:
 | **[Ohio History Connection](https://www.ohiohistory.org/)** | **[Spring 2027 Internship at the National Afro American Museum and Cultural Center](https://jobright.ai/jobs/info/6b298cad8c05d77f41272523?utm_campaign=1053&utm_source=git)** | Wilberforce, OH, United States | On Site | Dec 24 |
 | **[The Frick Collection](http://www.frick.org/)** | **[Editorial Internship for External Affairs](https://jobright.ai/jobs/info/6b1c6c0a4818b9566e31a016?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | ↳ | **[Media Production & Audio-Visual Services Internship](https://jobright.ai/jobs/info/6b1c6654ca2a1f46a5944a22?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| ↳ | **[Special Events Internship](https://jobright.ai/jobs/info/6b1c6c0a75a7562d0085ce06?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Multimedia Summer Intern](https://jobright.ai/jobs/info/6b1085ff0e58d1ef57a43aeb?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 24 |
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 24 |
 | **[Sinclair Inc.](http://sbgi.net)** | **[News Intern (Low Country Live)](https://jobright.ai/jobs/info/6af32c127c81de7a524bcc88?utm_campaign=1053&utm_source=git)** | Mount Pleasant, SC, United States | On Site | Dec 24 |
@@ -147,5 +146,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Literary Media](https://jobright.ai/jobs/info/6b265f1d8c05d77f412698a8?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Motion Picture](https://jobright.ai/jobs/info/6b265f1f14df4cb6e63c90ae?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[ByteDance](http://bytedance.com)** | **[Fashion Vertical Content Operation Project Intern (Lemon8 US) - 2027 Start](https://jobright.ai/jobs/info/6b12d1355be91c60e8da2650?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Non-Scripted TV](https://jobright.ai/jobs/info/6b262279095adb918528933f?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
