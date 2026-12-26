@@ -138,5 +138,4 @@ For a complete list, click the following sortable link below:
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 20 |
 | **[The Ambony](https://www.anpublishing.com/)** | **[Business and Finance Journalist (Intern)](https://jobright.ai/jobs/info/6b27dbd06b78cb638370c953?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 20 |
 | ↳ | **[Entertainment Journalist (Internship)](https://jobright.ai/jobs/info/6b27dbcfb389ac6326ac830b?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 20 |
-| **[Intuitive](https://www.intuitive.com/)** | **[Brand and Creative Studio Editor Intern](https://jobright.ai/jobs/info/6b2729116b78cb638370b482?utm_campaign=1053&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
