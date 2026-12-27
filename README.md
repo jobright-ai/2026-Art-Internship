@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[GTM Internship](https://jobright.ai/jobs/info/6b308487241a73c892d45ac6?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 26 |
+| **[Red Velvet Studios](redvelvetstudio.com)** | **[Music Content Intern (Spring 2027)](https://jobright.ai/jobs/info/6b30a345a1c613142a3b48ba?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 26 |
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
@@ -98,13 +98,13 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
 | **[Des Moines Performing Arts](https://desmoinesperformingarts.org/)** | **[Broadway Theater Camp - Internship (10-day opportunity, Summer 2027)](https://jobright.ai/jobs/info/6b2b0dc72c400b47be4a522f?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 22 |
-| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
-| ↳ | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
+| ↳ | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 22 |
 | **[Thomas Jefferson Foundation](https://www.monticello.org)** | **[Special Events Intern (Part-Time)](https://jobright.ai/jobs/info/6b2afe20fa9450e2fd07dc66?utm_campaign=1053&utm_source=git)** | Charlottesville, VA, United States | On Site | Dec 22 |
 | **[Mt. Lebanon Municipality](https://www.mtlebanon.org/)** | **[Mt. Lebanon Magazine & Public Information Office - Video Internship](https://jobright.ai/jobs/info/6b2afcef82ee6486b0b5518d?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 22 |
 | **[CYLNDR Studios](www.cylndr.com)** | **[CYLNDR Studios Internship - Jr. Content Creator](https://jobright.ai/jobs/info/6b2afa1182ee6486b0b54fa2?utm_campaign=1053&utm_source=git)** | Durham, NC, United States | Hybrid | Dec 22 |
@@ -142,6 +142,4 @@ For a complete list, click the following sortable link below:
 | **[Rocket](https://www.rocketcompanies.com)** | **[Event Production Intern - Summer 2027](https://jobright.ai/jobs/info/6b298f1a8c05d77f41272697?utm_campaign=1053&utm_source=git)** | Detroit, MI, United States | On Site | Dec 20 |
 | **[Moody's Analytics](https://www.moodys.com)** | **[Video Production & Editing Summer Intern](https://jobright.ai/jobs/info/6b29c89c8adab3bec5618cb1?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
 | **[Meridian International Center](http://www.meridian.org)** | **[Intern, Center for Culture & Sport Diplomacy](https://jobright.ai/jobs/info/6aff708c865dbcc3f26fc4cd?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 20 |
-| **[The Ambony](https://www.anpublishing.com/)** | **[Business and Finance Journalist (Intern)](https://jobright.ai/jobs/info/6b27dbd06b78cb638370c953?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 20 |
-| ↳ | **[Entertainment Journalist (Internship)](https://jobright.ai/jobs/info/6b27dbcfb389ac6326ac830b?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 20 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
