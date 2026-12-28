@@ -129,7 +129,4 @@ For a complete list, click the following sortable link below:
 | **[John Michael Kohler Arts Center](https://jmkac.org)** | **[Hospitality and Special Events Intern](https://jobright.ai/jobs/info/6b2b24532c400b47be4a58ef?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 21 |
 | **[Indianapolis Colts](http://www.colts.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b2ad96682ee6486b0b53d76?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 21 |
 | **[Elite Podcast Studio](ElitePodcastStudio.com)** | **[On-Camera Content Creator Intern (Paid, Part-Time Internship)](https://jobright.ai/jobs/info/6b29dabf8c05d77f41274cf1?utm_campaign=1053&utm_source=git)** | Odessa, FL, United States | On Site | Dec 21 |
-| **[Ascension](https://www.ascensionpress.com)** | **[YouTube Production Intern, Media Team](https://jobright.ai/jobs/info/6b2aea49fa9450e2fd07d114?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 21 |
-| **[Jenny Yoo Collection](https://www.jennyyoo.com)** | **[Spring 2027 Fabric Intern](https://jobright.ai/jobs/info/6b21cdeb7f1a1669054d37f9?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 21 |
-| **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[PGA Intern](https://jobright.ai/jobs/info/6b299aaa8adab3bec5617286?utm_campaign=1053&utm_source=git)** | Frisco, Texas, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
