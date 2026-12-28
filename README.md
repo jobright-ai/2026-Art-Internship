@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Pulchritude® Fashion](http://pulchritudefashion.com)** | **[Fashion Media Intern-AI Film](https://jobright.ai/jobs/info/6b32b2b94eb7c84abddb2142?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 28 |
 | **[Techyries](https://www.linktr.ee/techyries)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b32959c241a73c892d4bfd0?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 28 |
-| **[Gift](https://www.shine.gift)** | **[Artist Manager Intern](https://jobright.ai/jobs/info/6b3285cb4eb7c84abddadf9b?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 28 |
 | **[super{set}](https://www.superset.com/)** | **[Podcast Operations & Audience Growth Intern](https://jobright.ai/jobs/info/6b31fe1d253dbcd7bb02575a?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 28 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Video and Interactive Training Production Intern - Ditch Witch](https://jobright.ai/jobs/info/6aa3aa4c959a10d7230d3185?utm_campaign=1053&utm_source=git)** | Perry, OK, United States | On Site | Dec 28 |
 | **[Black Coaches Classic](http://www.roulhacenterprises.com)** | **[Volunteer Intern Videographer – Black Coaches Classic](https://jobright.ai/jobs/info/6b322ce8253dbcd7bb025adb?utm_campaign=1053&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
