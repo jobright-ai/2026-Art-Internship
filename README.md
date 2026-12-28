@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[New Holland Brewing Company](http://newhollandbrew.com)** | **[Events & Catering Intern](https://jobright.ai/jobs/info/6b32c54c241a73c892d4d09b?utm_campaign=1053&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 28 |
 | **[kweliTV, Inc.](https://www.kweli.tv)** | **[Digital Content Creator Intern](https://jobright.ai/jobs/info/6b32bfa076ff64cd1eb51b94?utm_campaign=1053&utm_source=git)** | Washington, District of Columbia, United States | Remote | Dec 28 |
 | **[Pulchritude® Fashion](http://pulchritudefashion.com)** | **[Fashion Media Intern-AI Film](https://jobright.ai/jobs/info/6b32b2b94eb7c84abddb2142?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 28 |
 | **[Techyries](https://www.linktr.ee/techyries)** | **[Video Editing Intern](https://jobright.ai/jobs/info/6b32959c241a73c892d4bfd0?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 28 |
@@ -106,7 +107,7 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
@@ -130,5 +131,4 @@ For a complete list, click the following sortable link below:
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Booking Intern](https://jobright.ai/jobs/info/6b0dbca62899ca3847389a64?utm_campaign=1053&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 22 |
 | **[Moody's Corporation](https://www.moodys.com)** | **[Video Production & Editing Summer Intern](https://jobright.ai/jobs/info/6b29e2278c05d77f41274f02?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[John Michael Kohler Arts Center](https://jmkac.org)** | **[Hospitality and Special Events Intern](https://jobright.ai/jobs/info/6b2b24532c400b47be4a58ef?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 21 |
-| **[Indianapolis Colts](http://www.colts.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b2ad96682ee6486b0b53d76?utm_campaign=1053&utm_source=git)** | Indianapolis, Indiana, United States | On Site | Dec 21 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
