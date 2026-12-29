@@ -57,9 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 29 |
+| **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 29 |
 | **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 29 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism & Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b33312d4eb7c84abddb4185?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 28 |
-| **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 28 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Live Events Creative](https://jobright.ai/jobs/info/6b330b692b2cc6cccfe7f5d9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | ↳ | **[Intern, International Creative Video](https://jobright.ai/jobs/info/6b33074d4eb7c84abddb3af9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | ↳ | **[Intern, Digital Editorial](https://jobright.ai/jobs/info/6b33074c241a73c892d4e505?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
@@ -77,8 +78,8 @@ For a complete list, click the following sortable link below:
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 | **[New York Post](http://nypost.com/)** | **[Digital News Production Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b1318861d0a5ca530b407af?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6af5f3d1a4a5218a07e81b33?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 26 |
@@ -110,11 +111,11 @@ For a complete list, click the following sortable link below:
 | **[Riddell](http://www.riddell.com/)** | **[Intern - MarCom (Generalist)](https://jobright.ai/jobs/info/6b2c0df9c59bb841665fb07e?utm_campaign=1053&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 23 |
 | **[Detroit Lions](http://www.detroitlions.com)** | **[Summer Video Intern](https://jobright.ai/jobs/info/6b2c0d433e6a59afa76cb0a9?utm_campaign=1053&utm_source=git)** | Allen Park, MI, United States | On Site | Dec 23 |
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Events Internship](https://jobright.ai/jobs/info/6b2bee463e6a59afa76ca0bc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
-| ↳ | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
+| ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
@@ -129,5 +130,4 @@ For a complete list, click the following sortable link below:
 | **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Video Documentation Intern](https://jobright.ai/jobs/info/6b2ae3a182ee6486b0b542c6?utm_campaign=1053&utm_source=git)** | Becket, Massachusetts, United States | Remote | Dec 22 |
 | **[POOLHOUSE](https://www.poolhouse.co)** | **[Intern, Video Editor](https://jobright.ai/jobs/info/6b2ae6d60f76006e96e0d9d1?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 22 |
 | **[John Michael Kohler Arts Center](https://jmkac.org)** | **[Hospitality and Special Events Intern](https://jobright.ai/jobs/info/6b2adb98fa9450e2fd07c81b?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 22 |
-| ↳ | **[Performing Arts Intern](https://jobright.ai/jobs/info/6b2ad0b890afa188b0bce57d?utm_campaign=1053&utm_source=git)** | Sheboygan, WI, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
