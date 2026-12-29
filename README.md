@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Reels & Shorts Editor Intern (Remote)](https://jobright.ai/jobs/info/6b342a818a2fac6e2201d409?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Muzeo Museum and Cultural Center](https://muzeo.org/)** | **[Guest Services/Graphic Design Paid Internship - Anaheim/OC Applicants Only](https://jobright.ai/jobs/info/6b33fa4e7705faf5cbe8c432?utm_campaign=1053&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 29 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Museum Editorial Summer Intern](https://jobright.ai/jobs/info/6b17488cb9f85466568f5257?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 29 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[First Lady's 2027 Summer Intern](https://jobright.ai/jobs/info/6b170e62bacfefb9f725bcea?utm_campaign=1053&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
@@ -81,8 +82,8 @@ For a complete list, click the following sortable link below:
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6af5f3d1a4a5218a07e81b33?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 26 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 26 |
@@ -117,7 +118,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
-| **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
