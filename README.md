@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 29 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism & Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b33312d4eb7c84abddb4185?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 28 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 28 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Live Events Creative](https://jobright.ai/jobs/info/6b330b692b2cc6cccfe7f5d9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
@@ -64,7 +65,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Digital Editorial](https://jobright.ai/jobs/info/6b33074c241a73c892d4e505?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | **[Formlabs](http://www.formlabs.com)** | **[Social Media Producer Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32f00a253dbcd7bb02c566?utm_campaign=1053&utm_source=git)** | Somerville, MA, United States | On Site | Dec 28 |
 | **[New Holland Brewing Company](http://newhollandbrew.com)** | **[Events & Catering Intern](https://jobright.ai/jobs/info/6b32c54c241a73c892d4d09b?utm_campaign=1053&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 28 |
-| **[super{set}](https://www.superset.com/)** | **[Podcast Operations & Audience Growth Intern](https://jobright.ai/jobs/info/6b31fe1d253dbcd7bb02575a?utm_campaign=1053&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 28 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Video and Interactive Training Production Intern - Ditch Witch](https://jobright.ai/jobs/info/6aa3aa4c959a10d7230d3185?utm_campaign=1053&utm_source=git)** | Perry, OK, United States | On Site | Dec 28 |
 | **[Black Coaches Classic](http://www.roulhacenterprises.com)** | **[Volunteer Intern Videographer – Black Coaches Classic](https://jobright.ai/jobs/info/6b322ce8253dbcd7bb025adb?utm_campaign=1053&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b32ee34a1c613142a3bcbb3?utm_campaign=1053&utm_source=git)** | Colorado Springs, CO, United States | On Site | Dec 27 |
@@ -114,7 +114,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 | **[Catholic Diocese of Arlington](https://www.arlingtondiocese.org)** | **[Editorial Intern - Arlington Catholic Herald](https://jobright.ai/jobs/info/6b2c494cc59bb841665fcdf5?utm_campaign=1053&utm_source=git)** | Arlington, VA, United States | On Site | Dec 22 |
 | **[Delhi Food Walks](http://delhifoodwalks.com)** | **[Paid Intern](https://jobright.ai/jobs/info/6b2ddfdc236dc79e96defaf8?utm_campaign=1053&utm_source=git)** | Delhi, Michigan, United States | On Site | Dec 22 |
