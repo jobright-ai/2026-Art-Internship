@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Simons Foundation](https://www.simonsfoundation.org)** | **[Editorial Intern, Quanta Books](https://jobright.ai/jobs/info/6afb8220c96cba79575bf8c3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[City of Oklahoma City](https://www.okc.gov/)** | **[Intern (Part-Time/Year-Round) - City](https://jobright.ai/jobs/info/6b34aa3d15592f2f616f6cf1?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 29 |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Content Clipping Intern – Remote](https://jobright.ai/jobs/info/6b34a16715592f2f616f6b44?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism and Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b3451bf8c97ce6de297929a?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Omni Care Internship Culinary / Winter 2027](https://jobright.ai/jobs/info/6b3412a329124bfbce9bc965?utm_campaign=1053&utm_source=git)** | Bretton Woods, NH, United States | On Site | Dec 29 |
 | **[Muzeo Museum and Cultural Center](https://muzeo.org/)** | **[Guest Services/Graphic Design Paid Internship - Anaheim/OC Applicants Only](https://jobright.ai/jobs/info/6b33fa4e7705faf5cbe8c432?utm_campaign=1053&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 29 |
