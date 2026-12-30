@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[TikTok / Short-Form Content Intern](https://jobright.ai/jobs/info/6b346e50266ae79a6dd83b50?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism and Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b3451bf8c97ce6de297929a?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Omni Care Internship Culinary / Winter 2027](https://jobright.ai/jobs/info/6b3412a329124bfbce9bc965?utm_campaign=1053&utm_source=git)** | Bretton Woods, NH, United States | On Site | Dec 29 |
 | **[Muzeo Museum and Cultural Center](https://muzeo.org/)** | **[Guest Services/Graphic Design Paid Internship - Anaheim/OC Applicants Only](https://jobright.ai/jobs/info/6b33fa4e7705faf5cbe8c432?utm_campaign=1053&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 29 |
