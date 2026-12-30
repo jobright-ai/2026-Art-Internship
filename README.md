@@ -57,7 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Intern / Video Content (Remote)](https://jobright.ai/jobs/info/6b348aac7705faf5cbe8e8b4?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
+| **[City of Oklahoma City](https://www.okc.gov/)** | **[Intern (Part-Time/Year-Round) - City](https://jobright.ai/jobs/info/6b34a6498c97ce6de297a053?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 29 |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Content Clipping Intern – Remote](https://jobright.ai/jobs/info/6b34a16715592f2f616f6b44?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
+| ↳ | **[Intern / Video Content (Remote)](https://jobright.ai/jobs/info/6b348aac7705faf5cbe8e8b4?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism and Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b3451bf8c97ce6de297929a?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
 | **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Omni Care Internship Culinary / Winter 2027](https://jobright.ai/jobs/info/6b3412a329124bfbce9bc965?utm_campaign=1053&utm_source=git)** | Bretton Woods, NH, United States | On Site | Dec 29 |
 | **[Muzeo Museum and Cultural Center](https://muzeo.org/)** | **[Guest Services/Graphic Design Paid Internship - Anaheim/OC Applicants Only](https://jobright.ai/jobs/info/6b33fa4e7705faf5cbe8c432?utm_campaign=1053&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 29 |
@@ -115,6 +117,4 @@ For a complete list, click the following sortable link below:
 | **[Riddell](http://www.riddell.com/)** | **[Intern - MarCom (Generalist)](https://jobright.ai/jobs/info/6b2c0df9c59bb841665fb07e?utm_campaign=1053&utm_source=git)** | Des Plaines, IL, United States | On Site | Dec 23 |
 | **[Detroit Lions](http://www.detroitlions.com)** | **[Summer Video Intern](https://jobright.ai/jobs/info/6b2c0d433e6a59afa76cb0a9?utm_campaign=1053&utm_source=git)** | Allen Park, MI, United States | On Site | Dec 23 |
 | **[Tarte Cosmetics](https://tartecosmetics.com/)** | **[Summer 2027 Events Internship](https://jobright.ai/jobs/info/6b2bee463e6a59afa76ca0bc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
-| ↳ | **[Unpaid News Intern](https://jobright.ai/jobs/info/6ace590e4391691a335ac06a?utm_campaign=1053&utm_source=git)** | Wichita, KS, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
