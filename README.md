@@ -57,14 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Reels & Shorts Editor Intern (Remote)](https://jobright.ai/jobs/info/6b342a818a2fac6e2201d409?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
+| **[Vent Now](https://www.ventnow.ai/)** | **[AI Content Creator Intern](https://jobright.ai/jobs/info/6b3443e5266ae79a6dd833b9?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 29 |
+| **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Omni Care Internship Culinary / Winter 2027](https://jobright.ai/jobs/info/6b3412a329124bfbce9bc965?utm_campaign=1053&utm_source=git)** | Bretton Woods, NH, United States | On Site | Dec 29 |
 | **[Muzeo Museum and Cultural Center](https://muzeo.org/)** | **[Guest Services/Graphic Design Paid Internship - Anaheim/OC Applicants Only](https://jobright.ai/jobs/info/6b33fa4e7705faf5cbe8c432?utm_campaign=1053&utm_source=git)** | Anaheim, CA, United States | On Site | Dec 29 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Museum Editorial Summer Intern](https://jobright.ai/jobs/info/6b17488cb9f85466568f5257?utm_campaign=1053&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 29 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[First Lady's 2027 Summer Intern](https://jobright.ai/jobs/info/6b170e62bacfefb9f725bcea?utm_campaign=1053&utm_source=git)** | North Carolina, United States | Hybrid | Dec 29 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 29 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 29 |
 | **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 29 |
-| **[Omni Hotels & Resorts](http://www.omnihotels.com/)** | **[Omni Care Internship Culinary / Winter 2027](https://jobright.ai/jobs/info/6b3412a329124bfbce9bc965?utm_campaign=1053&utm_source=git)** | Bretton Woods, NH, United States | On Site | Dec 28 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism & Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b33312d4eb7c84abddb4185?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 28 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Live Events Creative](https://jobright.ai/jobs/info/6b330b692b2cc6cccfe7f5d9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | ↳ | **[Intern, International Creative Video](https://jobright.ai/jobs/info/6b33074d4eb7c84abddb3af9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
@@ -118,6 +118,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 23 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Distribution Intern, Sandbox Films](https://jobright.ai/jobs/info/6b0e62b6bfbd3c7230fb1f87?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | ↳ | **[Video Intern, Quanta Magazine](https://jobright.ai/jobs/info/6b0e62ad8da39f9dd1b918fc?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
-| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6a9b499c9c24314c35f98c11?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
+| **[HDR](http://www.hdrinc.com)** | **[Cultural Resources Intern-WG](https://jobright.ai/jobs/info/6aade4a43d96632d741b0111?utm_campaign=1053&utm_source=git)** | Austin, TX, United States | On Site | Dec 23 |
 | **[The Fame Magazine](thefamemag.com)** | **[Staff Members/Journalists](https://jobright.ai/jobs/info/6b2b8df8b9c5ea21ace08386?utm_campaign=1053&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
