@@ -114,6 +114,4 @@ For a complete list, click the following sortable link below:
 | **[JPL](https://jpl.agency)** | **[Event & Production Intern (Summer 2027)](https://jobright.ai/jobs/info/6b10a4ad54b2ba99e32cbe36?utm_campaign=1053&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 24 |
 | **[Sinclair Inc.](http://sbgi.net)** | **[News Intern (Low Country Live)](https://jobright.ai/jobs/info/6af32c127c81de7a524bcc88?utm_campaign=1053&utm_source=git)** | Mount Pleasant, SC, United States | On Site | Dec 24 |
 | **[Girl Scouts of Citrus Council](https://www.citrus-gs.org/)** | **[Intern for the Girl Scout Experience Team](https://jobright.ai/jobs/info/6aaaaea78e1bf0f764af5a6c?utm_campaign=1053&utm_source=git)** | Orlando, FL, United States | On Site | Dec 23 |
-| **[Ascension](https://www.ascensionpress.com)** | **[Digital Content Intern, Media Team](https://jobright.ai/jobs/info/6b2c06bc3e6a59afa76cad3d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 23 |
-| ↳ | **[Digital Content Intern, App Team](https://jobright.ai/jobs/info/6b2c06c2b9c5ea21ace0a67d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 23 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
