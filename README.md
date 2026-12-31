@@ -57,7 +57,6 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Short-Form Content Strategy Intern](https://jobright.ai/jobs/info/6b35b33e4aff1da020ca628d?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 30 |
 | **[Hollywood Music Video Awards (HMVAs)](hollywoodmvas.com)** | **[Event Production Intern (Spring 2027)](https://jobright.ai/jobs/info/6b35b31623c9935090aedf2d?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[Iowa State Fair](https://iowastatefair.org)** | **[Competitive Events Entry Intern](https://jobright.ai/jobs/info/6b358c52d57a28677af88aed?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
 | ↳ | **[Competitive Events Special Projects Intern](https://jobright.ai/jobs/info/6b358c4c23c9935090aed8f8?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
