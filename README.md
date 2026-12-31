@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 31 |
+| **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - A&R Research (Paid)](https://jobright.ai/jobs/info/6b1b523933da2cbc90ec73fe?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
+| **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Media Production Intern (In- Person) Spring 2027](https://jobright.ai/jobs/info/6afb81d0c96cba79575bf870?utm_campaign=1053&utm_source=git)** | Mobile, AL, United States | On Site | Dec 31 |
 | **[Blizzard Entertainment](http://blizzard.com)** | **[Blizzard 2027 Summer Internships - VFX](https://jobright.ai/jobs/info/6afcdb4cd1637502949279e3?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 31 |
 | **[Hollywood Music Video Awards (HMVAs)](hollywoodmvas.com)** | **[Event Production Intern (Spring 2027)](https://jobright.ai/jobs/info/6b35b31623c9935090aedf2d?utm_campaign=1053&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 30 |
 | **[Iowa State Fair](https://iowastatefair.org)** | **[Competitive Events Entry Intern](https://jobright.ai/jobs/info/6b358c52d57a28677af88aed?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
@@ -91,8 +94,8 @@ For a complete list, click the following sortable link below:
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
-| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa16331ef23570cae2439e4?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
+| ↳ | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6af5f3d1a4a5218a07e81b33?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 26 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 26 |
@@ -107,5 +110,4 @@ For a complete list, click the following sortable link below:
 | **[NYC Department of Health and Mental Hygiene](https://www.nyc.gov/site/doh/index.page)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e620e253dbcd7bb021588?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
 | **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - Artist Management (Paid)](https://jobright.ai/jobs/info/6b11ca9bffcc4a68edc52801?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | **[Department of Finance](https://www.finance-ni.gov.uk)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e73f2a1c613142a3b1db6?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
-| **[ImageSFX](https://www.imagesfx.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b2db07801d02c0be7f133ad?utm_campaign=1053&utm_source=git)** | Baltimore, MD, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
