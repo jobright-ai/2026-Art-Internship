@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Iowa State Fair](https://iowastatefair.org)** | **[Competitive Events Entry Intern](https://jobright.ai/jobs/info/6b358c52d57a28677af88aed?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
+| ↳ | **[Competitive Events Special Projects Intern](https://jobright.ai/jobs/info/6b358c4c23c9935090aed8f8?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
 | **[Klick](https://www.klick.com)** | **[Associate Video Editor, Summer 2027](https://jobright.ai/jobs/info/6b1856452577beec1bc160fa?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 30 |
 | **[Local](https://www.localmedia.co/)** | **[Digital Editor Internship](https://jobright.ai/jobs/info/6b353410d57a28677af86b94?utm_campaign=1053&utm_source=git)** | Greater Minneapolis–St. Paul Area, United States | Remote | Dec 30 |
 | **[Audacy, Inc.](https://audacyinc.com/)** | **[Winter/Spring Internship](https://jobright.ai/jobs/info/6b0ddad4f91499900ee5a152?utm_campaign=1053&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 30 |
@@ -71,7 +73,6 @@ For a complete list, click the following sortable link below:
 | **[Martin Marietta](http://martinmarietta.com)** | **[Intern, Production (Summer 2027)](https://jobright.ai/jobs/info/6af37417769e9374033c67a0?utm_campaign=1053&utm_source=git)** | Blountville, TN, United States | On Site | Dec 29 |
 | **[Obsidian Entertainment](http://www.obsidian.net/)** | **[Character Animator - 2027 Summer Internship](https://jobright.ai/jobs/info/6b175362846376c5e53cacb2?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 29 |
 | **[Duolingo](https://www.duolingo.com)** | **[Technical Animator, Thrive Intern](https://jobright.ai/jobs/info/6b1710d80e5f00f17d06ab56?utm_campaign=1053&utm_source=git)** | Pittsburgh, PA, United States | On Site | Dec 29 |
-| **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism & Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b33312d4eb7c84abddb4185?utm_campaign=1053&utm_source=git)** | United States | Remote | Dec 28 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, Live Events Creative](https://jobright.ai/jobs/info/6b330b692b2cc6cccfe7f5d9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | ↳ | **[Intern, International Creative Video](https://jobright.ai/jobs/info/6b33074d4eb7c84abddb3af9?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | ↳ | **[Intern, Digital Editorial](https://jobright.ai/jobs/info/6b33074c241a73c892d4e505?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
