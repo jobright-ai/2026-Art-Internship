@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Elite Podcast Studio](ElitePodcastStudio.com)** | **[Tampa Content Creator (Internship)](https://jobright.ai/jobs/info/6b3699012b2a00ec06fcd014?utm_campaign=1053&utm_source=git)** | Odessa, FL, United States | On Site | Dec 31 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Unpaid Intern](https://jobright.ai/jobs/info/6a9674f7455eaf6a08c17881?utm_campaign=1053&utm_source=git)** | Peoria, IL, United States | On Site | Dec 31 |
 | **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - A&R Research (Paid)](https://jobright.ai/jobs/info/6b1b523933da2cbc90ec73fe?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 31 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Media Production Intern (In- Person) Spring 2027](https://jobright.ai/jobs/info/6afb81d0c96cba79575bf870?utm_campaign=1053&utm_source=git)** | Mobile, AL, United States | On Site | Dec 31 |
@@ -66,7 +67,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Competitive Events Special Projects Intern](https://jobright.ai/jobs/info/6b358c4c23c9935090aed8f8?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 30 |
 | **[Klick](https://www.klick.com)** | **[Associate Video Editor, Summer 2027](https://jobright.ai/jobs/info/6b1856452577beec1bc160fa?utm_campaign=1053&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 30 |
 | **[Audacy, Inc.](https://audacyinc.com/)** | **[Winter/Spring Internship](https://jobright.ai/jobs/info/6b0ddad4f91499900ee5a152?utm_campaign=1053&utm_source=git)** | Buffalo, NY, United States | On Site | Dec 30 |
-| **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Journalism & Press Intern (Volunteer)](https://jobright.ai/jobs/info/6b3502a74aff1da020ca2fef?utm_campaign=1053&utm_source=git)** | New York, NY, United States | Remote | Dec 30 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Global Production](https://jobright.ai/jobs/info/6b1ff43b5db7d5b781939e2a?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[Simons Foundation](https://www.simonsfoundation.org)** | **[Editorial Intern, Quanta Books](https://jobright.ai/jobs/info/6afb8220c96cba79575bf8c3?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 30 |
 | **[City of Oklahoma City](https://www.okc.gov/)** | **[Intern (Part-Time/Year-Round) - City](https://jobright.ai/jobs/info/6b34aa3d15592f2f616f6cf1?utm_campaign=1053&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 29 |
