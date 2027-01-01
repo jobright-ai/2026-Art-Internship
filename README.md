@@ -109,6 +109,4 @@ For a complete list, click the following sortable link below:
 | **[Children's Hospital Colorado](https://www.childrenscolorado.org)** | **[Video Producer Intern](https://jobright.ai/jobs/info/6b2eaed7241a73c892d436db?utm_campaign=1053&utm_source=git)** | Aurora, CO, United States | Hybrid | Dec 25 |
 | **[Nexstar Media Group, Inc.](http://www.nexstar.tv)** | **[Intern/News](https://jobright.ai/jobs/info/6a52fd288ef95364ead909bd?utm_campaign=1053&utm_source=git)** | Panama City, FL, United States | On Site | Dec 25 |
 | ↳ | **[Digital Content Intern, Unpaid](https://jobright.ai/jobs/info/6aba9ed7ad8589219ef7e4ef?utm_campaign=1053&utm_source=git)** | Shreveport, Louisiana, United States | On Site | Dec 25 |
-| **[City of New York](http://www1.nyc.gov)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e6711253dbcd7bb021631?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
-| **[NYC Department of Health and Mental Hygiene](https://www.nyc.gov/site/doh/index.page)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e620e253dbcd7bb021588?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
