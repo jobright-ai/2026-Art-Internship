@@ -86,6 +86,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Digital Editorial](https://jobright.ai/jobs/info/6b33074c241a73c892d4e505?utm_campaign=1053&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 28 |
 | **[Formlabs](http://www.formlabs.com)** | **[Social Media Producer Intern (Summer 2027)](https://jobright.ai/jobs/info/6b32f00a253dbcd7bb02c566?utm_campaign=1053&utm_source=git)** | Somerville, MA, United States | On Site | Dec 28 |
 | **[New Holland Brewing Company](http://newhollandbrew.com)** | **[Events & Catering Intern](https://jobright.ai/jobs/info/6b32c54c241a73c892d4d09b?utm_campaign=1053&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 28 |
+| ↳ | **[Events & Catering Winter Internship](https://jobright.ai/jobs/info/6b376dc5d5e448a481eba64a?utm_campaign=1053&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 28 |
 | **[The Toro Company](https://www.thetorocompany.com)** | **[Video and Interactive Training Production Intern - Ditch Witch](https://jobright.ai/jobs/info/6aa3aa4c959a10d7230d3185?utm_campaign=1053&utm_source=git)** | Perry, OK, United States | On Site | Dec 28 |
 | **[Black Coaches Classic](http://www.roulhacenterprises.com)** | **[Volunteer Intern Videographer – Black Coaches Classic](https://jobright.ai/jobs/info/6b322ce8253dbcd7bb025adb?utm_campaign=1053&utm_source=git)** | Boston, MA, United States | On Site | Dec 27 |
 | **[Martin Marietta](http://martinmarietta.com)** | **[Production Intern](https://jobright.ai/jobs/info/6b32ee34a1c613142a3bcbb3?utm_campaign=1053&utm_source=git)** | Colorado Springs, CO, United States | On Site | Dec 27 |
@@ -104,5 +105,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[CURATED, College Associate](https://jobright.ai/jobs/info/6b2623c08c05d77f41269190?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 26 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 26 |
-| **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
