@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Jan 01 |
 | **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Jan 01 |
+| **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Jan 01 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Content Studio Co-op (January to June)](https://jobright.ai/jobs/info/6b241bfae1324869ae9fd1bc?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 31 |
 | **[Fever](https://www.feverup.com)** | **[Candlelight Production Intern - Vancouver](https://jobright.ai/jobs/info/6b36bf416887318a209d1426?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
 | ↳ | **[Candlelight Intern - Vancouver](https://jobright.ai/jobs/info/6b24188b155d4348d2e2c250?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
