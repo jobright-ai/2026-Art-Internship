@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 31 |
+| **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Jan 01 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Content Studio Co-op (January to June)](https://jobright.ai/jobs/info/6b241bfae1324869ae9fd1bc?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 31 |
 | **[Fever](https://www.feverup.com)** | **[Candlelight Production Intern - Vancouver](https://jobright.ai/jobs/info/6b36bf416887318a209d1426?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
 | ↳ | **[Candlelight Intern - Vancouver](https://jobright.ai/jobs/info/6b24188b155d4348d2e2c250?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
@@ -105,5 +105,4 @@ For a complete list, click the following sortable link below:
 | **[ASM Global](https://asmglobal.com/)** | **[Hospitality Intern - The Meadows Music Theater](https://jobright.ai/jobs/info/6a510fcabf63b66c79978842?utm_campaign=1053&utm_source=git)** | Hartford, CT, United States | On Site | Dec 26 |
 | **[NewsBreak](http://www.newsbreak.com)** | **[Short Drama Creative Editor Intern](https://jobright.ai/jobs/info/6ad15f0ae2d41540d4a70769?utm_campaign=1053&utm_source=git)** | Mountain View, CA, United States | On Site | Dec 26 |
 | **[NYC Department of Finance](http://www.nyc.gov/html/dof/html/home/home.shtml)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2eb4ae2b2cc6cccfe74750?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
-| **[Children's Hospital Colorado](https://www.childrenscolorado.org)** | **[Video Producer Intern](https://jobright.ai/jobs/info/6b2eaed7241a73c892d436db?utm_campaign=1053&utm_source=git)** | Aurora, CO, United States | Hybrid | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
