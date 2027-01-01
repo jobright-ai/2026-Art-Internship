@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Dec 31 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Content Studio Co-op (January to June)](https://jobright.ai/jobs/info/6b241bfae1324869ae9fd1bc?utm_campaign=1053&utm_source=git)** | Irvine, CA, United States | On Site | Dec 31 |
 | **[Fever](https://www.feverup.com)** | **[Candlelight Production Intern - Vancouver](https://jobright.ai/jobs/info/6b36bf416887318a209d1426?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
 | ↳ | **[Candlelight Intern - Vancouver](https://jobright.ai/jobs/info/6b24188b155d4348d2e2c250?utm_campaign=1053&utm_source=git)** | Vancouver, BC, Canada | On Site | Dec 31 |
@@ -97,7 +98,6 @@ For a complete list, click the following sortable link below:
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
-| **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Internal Communications Specialist)](https://jobright.ai/jobs/info/6aa168cfdbc0e60e37e111eb?utm_campaign=1053&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 26 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6af5f3d1a4a5218a07e81b33?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 26 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 26 |
