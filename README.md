@@ -111,5 +111,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Digital Content Intern, Unpaid](https://jobright.ai/jobs/info/6aba9ed7ad8589219ef7e4ef?utm_campaign=1053&utm_source=git)** | Shreveport, Louisiana, United States | On Site | Dec 25 |
 | **[City of New York](http://www1.nyc.gov)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e6711253dbcd7bb021631?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 | **[NYC Department of Health and Mental Hygiene](https://www.nyc.gov/site/doh/index.page)** | **[PEA Graduate Intern](https://jobright.ai/jobs/info/6b2e620e253dbcd7bb021588?utm_campaign=1053&utm_source=git)** | Manhattan, NY, United States | On Site | Dec 25 |
-| **[Roc Nation](http://rocnation.com)** | **[Spring 2027 Intern - Artist Management (Paid)](https://jobright.ai/jobs/info/6b11ca9bffcc4a68edc52801?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 25 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
