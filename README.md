@@ -106,5 +106,4 @@ For a complete list, click the following sortable link below:
 | **[Chicago Union](https://watchufa.com/union)** | **[Video Production Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe7241a73c892d45636?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Sports Analytics & Film Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b303fe6241a73c892d45634?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
-| **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
