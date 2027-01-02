@@ -58,7 +58,6 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Minor Football League](http://www.mflishere.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6b3891736887318a209d576d?utm_campaign=1053&utm_source=git)** | United States | Remote | Jan 01 |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Community & Social Engagement Intern](https://jobright.ai/jobs/info/6b38810a58d1f68124157cc8?utm_campaign=1053&utm_source=git)** | United States | Remote | Jan 01 |
 | **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Company Management Internship](https://jobright.ai/jobs/info/6b25b8878adab3bec560bc4c?utm_campaign=1053&utm_source=git)** | Becket, Massachusetts, United States | On Site | Jan 01 |
 | **[Detroit PBS](http://www.dptv.org/home/)** | **[One Detroit Journalism and Video Production Intern – Spring 2027 (Unpaid)](https://jobright.ai/jobs/info/6b37f6a9dc2f7ffbf87dc2d5?utm_campaign=1053&utm_source=git)** | Wixom, MI, United States | On Site | Jan 01 |
 | **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Jan 01 |
