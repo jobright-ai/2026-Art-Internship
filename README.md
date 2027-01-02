@@ -57,7 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Video Editing Intern (TikTok, Reels, Shorts)](https://jobright.ai/jobs/info/6b3839394d43cd23618d2f5b?utm_campaign=1053&utm_source=git)** | United States | Remote | Jan 01 |
+| **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Company Management Internship](https://jobright.ai/jobs/info/6b25b8878adab3bec560bc4c?utm_campaign=1053&utm_source=git)** | Becket, Massachusetts, United States | On Site | Jan 01 |
 | **[Detroit PBS](http://www.dptv.org/home/)** | **[One Detroit Journalism and Video Production Intern – Spring 2027 (Unpaid)](https://jobright.ai/jobs/info/6b37f6a9dc2f7ffbf87dc2d5?utm_campaign=1053&utm_source=git)** | Wixom, MI, United States | On Site | Jan 01 |
 | **[ASTM International](http://www.astm.org)** | **[Intern, Book Publishing Research Coordinator](https://jobright.ai/jobs/info/6b3755dad5e448a481eba211?utm_campaign=1053&utm_source=git)** | United States | On Site | Jan 01 |
 | **[ArtsQuest](http://www.artsquest.org/)** | **[ARTS ADMIN & EDUCATION INTERN](https://jobright.ai/jobs/info/6afdbdbd0324c008a17e0929?utm_campaign=1053&utm_source=git)** | Bethlehem, PA, United States | On Site | Jan 01 |
