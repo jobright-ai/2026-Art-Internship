@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Minor Football League](http://www.mflishere.com)** | **[Editorial Intern](https://jobright.ai/jobs/info/6b3891736887318a209d576d?utm_campaign=1053&utm_source=git)** | United States | Remote | Jan 01 |
 | **[Vent Now](https://www.ventnow.ai/)** | **[Community & Social Engagement Intern](https://jobright.ai/jobs/info/6b38810a58d1f68124157cc8?utm_campaign=1053&utm_source=git)** | United States | Remote | Jan 01 |
 | **[Jacob's Pillow Dance Festival](https://www.jacobspillow.org)** | **[Company Management Internship](https://jobright.ai/jobs/info/6b25b8878adab3bec560bc4c?utm_campaign=1053&utm_source=git)** | Becket, Massachusetts, United States | On Site | Jan 01 |
 | **[Detroit PBS](http://www.dptv.org/home/)** | **[One Detroit Journalism and Video Production Intern – Spring 2027 (Unpaid)](https://jobright.ai/jobs/info/6b37f6a9dc2f7ffbf87dc2d5?utm_campaign=1053&utm_source=git)** | Wixom, MI, United States | On Site | Jan 01 |
@@ -107,6 +108,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Game Presentation Intern (Elmhurst - Langhorst Field)](https://jobright.ai/jobs/info/6b303fe54eb7c84abddaaa11?utm_campaign=1053&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 26 |
 | **[National Education Association](http://www.nea.org)** | **[NEA Editorial Intern, Center for Communications  (Spring 2027)](https://jobright.ai/jobs/info/6b14b3f6a46132e54641997d?utm_campaign=1053&utm_source=git)** | Washington, DC, United States | On Site | Dec 26 |
 | **[Krause Group](https://www.krausegroup.com)** | **[Sports Media & Team Content Intern](https://jobright.ai/jobs/info/6af5f3d1a4a5218a07e81b33?utm_campaign=1053&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 26 |
-| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship Content Production Internship](https://jobright.ai/jobs/info/6b14cac88417a14ef1862fb6?utm_campaign=1053&utm_source=git)** | New York City, NY, United States | On Site | Dec 26 |
-| ↳ | **[CURATED, College Associate](https://jobright.ai/jobs/info/6b2623c08c05d77f41269190?utm_campaign=1053&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
